@@ -1,0 +1,35 @@
+codename: realme-neo8
+aliases:
+- RMX8899
+- RE6402L1
+name: Realme Neo8 5G
+vendor: Realme
+year: 2026
+soc: sm8845
+soc_name: Snapdragon 8 Gen 5
+nfc: true
+stock_android: Android 16, Realme UI 7.0
+variants:
+- ram_gb: 12
+  storage_gb: 256
+- ram_gb: 16
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 512
+- ram_gb: 16
+  storage_gb: 512
+- ram_gb: 16
+  storage_gb: 1024
+upstream_os:
+  ut:
+    key: realme-neo8
+    listed: false
+    note: No Ubuntu Touch listing found for RMX8899 or realme-neo8.
+    source: devices.ubuntu-touch.io
+    checked: '2026-11-30'
+  nura:
+    status: not-checked
+    image: none
+    note: Unofficial TWRP thread uses RE6402L1 and labels the chip SM8850, which conflicts with GSMArena SM8845. Bootloader unlock for RMX8899 is unverified.
+    source: https://www.gsmarena.com/realme_neo8_5g-14408.php
+    checked: '2026-11-30'
