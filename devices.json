@@ -1714,6 +1714,50 @@
     }
   },
   {
+    "id": "nothing-pacman",
+    "codename": "nothing-pacman",
+    "aliases": [
+      "pacman"
+    ],
+    "name": "Nothing Phone (2a)",
+    "vendor": "Nothing",
+    "year": 2024,
+    "soc": "mt6886",
+    "soc_name": "Dimensity 7200 Pro",
+    "nfc": true,
+    "stock_android": "Android 14, Nothing OS",
+    "variants": [
+      {
+        "ram_gb": 8,
+        "storage_gb": 128
+      },
+      {
+        "ram_gb": 8,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "pacman",
+        "listed": false,
+        "note": "Geratenseite devices.ubuntu-touch.io/device/pacman war beim Abruf nicht erreichbar, deshalb nicht als gelistet gewertet.",
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-11-29"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "wiki.nura.eco war durch Anubis blockiert. LineageOS-Wiki devices/Pacman gibt 404, also kein offizieller Eintrag. Inoffizielle Ports existieren.",
+        "source": "https://wiki.lineageos.org/devices/Pacman/",
+        "checked": "2026-11-29"
+      }
+    }
+  },
+  {
     "id": "nothing-pong",
     "codename": "nothing-pong",
     "name": "Nothing Phone (2)",
@@ -5494,6 +5538,59 @@
     }
   },
   {
+    "id": "realme-neo8",
+    "codename": "realme-neo8",
+    "aliases": [
+      "RMX8899",
+      "RE6402L1"
+    ],
+    "name": "Realme Neo8 5G",
+    "vendor": "Realme",
+    "year": 2026,
+    "soc": "sm8845",
+    "soc_name": "Snapdragon 8 Gen 5",
+    "nfc": true,
+    "stock_android": "Android 16, Realme UI 7.0",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 1024
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "realme-neo8",
+        "listed": false,
+        "note": "No Ubuntu Touch listing found for RMX8899 or realme-neo8.",
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-11-30"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Unofficial TWRP thread uses RE6402L1 and labels the chip SM8850, which conflicts with GSMArena SM8845. Bootloader unlock for RMX8899 is unverified.",
+        "source": "https://www.gsmarena.com/realme_neo8_5g-14408.php",
+        "checked": "2026-11-30"
+      }
+    }
+  },
+  {
     "id": "realme-pgkm10",
     "codename": "realme-pgkm10",
     "name": "Realme GT Neo 5 / GT 3",
@@ -6135,7 +6232,11 @@
     "variants": [
       {
         "ram_gb": 12,
-        "storage_gb": null
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
       }
     ],
     "upstream_os": {
@@ -6151,9 +6252,9 @@
       "nura": {
         "status": "unverified",
         "image": "none",
-        "note": "Official LineageOS 23.2 for SM-N975F, SM-N975F/DS. No postmarketOS device package found in main, community or testing. RAM options from the LineageOS wiki; storage combinations not verified.",
+        "note": "Official LineageOS 23.2 for SM-N975F and SM-N975F/DS, nightly 2026-11-29. No usable postmarketOS image; the Nura wiki was blocked and the unofficial port does not boot a display. Storage 256 or 512 GB with 12 GB RAM, verified on GSMArena 2026-12-01.",
         "source": "https://wiki.lineageos.org/devices/d2s/",
-        "checked": "2026-10-22"
+        "checked": "2026-12-01"
       }
     }
   },

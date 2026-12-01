@@ -5,7 +5,9 @@ year: 2019
 soc_name: Exynos 9825
 variants:
 - ram_gb: 12
-  storage_gb: null
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 512
 upstream_os:
   ut:
     key: d2s
@@ -18,7 +20,8 @@ upstream_os:
   nura:
     status: unverified
     image: none
-    note: Official LineageOS 23.2 for SM-N975F, SM-N975F/DS. No postmarketOS device package found in main,
-      community or testing. RAM options from the LineageOS wiki; storage combinations not verified.
+    note: Official LineageOS 23.2 for SM-N975F and SM-N975F/DS, nightly 2026-11-29. No usable postmarketOS
+      image; the Nura wiki was blocked and the unofficial port does not boot a display. Storage 256 or 512 GB
+      with 12 GB RAM, verified on GSMArena 2026-12-01.
     source: https://wiki.lineageos.org/devices/d2s/
-    checked: '2026-10-22'
+    checked: '2026-12-01'
