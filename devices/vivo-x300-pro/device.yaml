@@ -1,0 +1,34 @@
+codename: vivo-x300-pro
+aliases:
+- V2502A
+- V2502DA
+- V2514
+name: vivo X300 Pro
+vendor: Vivo
+year: 2025
+soc: mt6993
+soc_name: Dimensity 9500
+nfc: true
+stock_android: Android 16, OriginOS 6
+variants:
+- ram_gb: 12
+  storage_gb: 256
+- ram_gb: 16
+  storage_gb: 512
+- ram_gb: 16
+  storage_gb: 1024
+upstream_os:
+  ut:
+    key: vivo-x300-pro
+    listed: false
+    note: No Ubuntu Touch listing found for the X300 Pro.
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-02'
+  nura:
+    status: not-checked
+    image: none
+    note: Do not buy. Bootloader cannot be unlocked; no official vivo unlock path, no custom
+      recovery or ROM, so no Linux port is possible. Vendor model mapping for V2514 is
+      unconfirmed; codename pd2502 is third-party only.
+    source: https://en.wikipedia.org/wiki/Bootloader_unlocking
+    checked: '2026-12-02'
