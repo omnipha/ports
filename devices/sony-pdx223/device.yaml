@@ -1,22 +1,32 @@
 codename: sony-pdx223
+aliases:
+- pdx223
 name: Sony Xperia 1 IV
 vendor: Sony
 year: 2022
 soc: sm8450
-soc_name: Snapdragon 8 Gen1
+soc_name: Snapdragon 8 Gen 1
+nfc: true
+stock_android: Android 12, up to Android 14
 variants:
 - ram_gb: 12
-  storage_gb: null
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 512
+- ram_gb: 16
+  storage_gb: 512
 upstream_os:
   ut:
     key: pdx223
     listed: false
+    note: No Ubuntu Touch listing found for the Xperia 1 IV.
     source: devices.ubuntu-touch.io
-    checked: '2026-10-22'
+    checked: '2026-12-05'
   nura:
     status: unverified
     image: none
-    note: Official LineageOS 24.0 for XQ-CT44, XQ-CT54, XQ-CT72. No postmarketOS device package found
-      in main, community or testing. RAM options from the LineageOS wiki; storage combinations not verified.
+    note: Official LineageOS 24.0 for XQ-CT44, XQ-CT54 and XQ-CT72. US model XQ-CT62 is
+      not listed and has no official unlock. No postmarketOS package found; Nura has
+      no recorded boot.
     source: https://wiki.lineageos.org/devices/pdx223/
-    checked: '2026-10-22'
+    checked: '2026-12-05'

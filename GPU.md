@@ -9,7 +9,7 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 
 **Max RAM** is the largest sold variant. For language models RAM usually limits model size before the GPU does. A device is not suitable just because it appears here: check the Linux GPU column and [DEVICES.md](DEVICES.md).
 
-65 of 260 devices have a known GPU. 195 are not mapped yet.
+66 of 261 devices have a known GPU. 195 are not mapped yet.
 
 | Phone | SoC | GPU | 3DMark Wild Life Extreme | Geekbench 6 OpenCL | Max RAM | Linux GPU |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,13 +26,14 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 | [OnePlus Ace 2](https://github.com/omnipha/ports/tree/main/devices/oneplus-phk110) | Snapdragon 8+ Gen 1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 16 GB | untested |
 | [Poco F5 Pro / Redmi K60](https://github.com/omnipha/ports/tree/main/devices/xiaomi-mondrian) | Snapdragon 8+ Gen 1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 16 GB | untested |
 | [Realme GT Neo 5 / GT 3](https://github.com/omnipha/ports/tree/main/devices/realme-pgkm10) | Snapdragon 8+ Gen 1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 16 GB | untested |
+| [Sony Xperia 1 IV](https://github.com/omnipha/ports/tree/main/devices/sony-pdx223) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 16 GB | untested |
 | [Motorola edge 30 ultra](https://github.com/omnipha/ports/tree/main/devices/motorola-eqs) | Snapdragon 8+ Gen1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Motorola ThinkPhone by motorola](https://github.com/omnipha/ports/tree/main/devices/motorola-bronco) | Snapdragon 8+ Gen1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Nothing Phone (2)](https://github.com/omnipha/ports/tree/main/devices/nothing-pong) | Snapdragon 8+ Gen 1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
+| [OnePlus 10 Pro](https://github.com/omnipha/ports/tree/main/devices/oneplus-negroni) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Oppo Find X5 Pro](https://github.com/omnipha/ports/tree/main/devices/oppo-cph2305) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Realme GT 2 Pro](https://github.com/omnipha/ports/tree/main/devices/realme-rmx3301) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Solana Saga](https://github.com/omnipha/ports/tree/main/devices/solana-ingot) | Snapdragon 8+ Gen1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
-| [Sony Xperia 1 IV](https://github.com/omnipha/ports/tree/main/devices/sony-pdx223) | Snapdragon 8 Gen1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Xiaomi 12](https://github.com/omnipha/ports/tree/main/devices/xiaomi-cupid) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Xiaomi 12 Pro](https://github.com/omnipha/ports/tree/main/devices/xiaomi-zeus) | Snapdragon 8 Gen 1 (`sm8450`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |
 | [Xiaomi 12S](https://github.com/omnipha/ports/tree/main/devices/xiaomi-mayfly) | Snapdragon 8+ Gen1 (`sm8475`) | Adreno 730 | 2544 | 5752 | 12 GB | untested |

@@ -1,0 +1,32 @@
+codename: oneplus-negroni
+name: OnePlus 10 Pro
+vendor: OnePlus
+year: 2022
+soc: sm8450
+soc_name: Snapdragon 8 Gen 1
+nfc: true
+stock_android: Android 12, up to Android 14, OxygenOS 14
+variants:
+- ram_gb: 8
+  storage_gb: 128
+- ram_gb: 8
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 512
+upstream_os:
+  ut:
+    key: negroni
+    listed: false
+    note: No Ubuntu Touch listing found for the OnePlus 10 Pro.
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-05'
+  nura:
+    status: unverified
+    image: none
+    note: No official LineageOS device page. Community Arch Linux ARM port exists for
+      NE2210; not tested by us. Unlocked EU/global units use fastboot flashing unlock.
+      Avoid T-Mobile NE2217.
+    source: https://github.com/withsalt/oneplus-negroni-arch-linux
+    checked: '2026-12-05'
