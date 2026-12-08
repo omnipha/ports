@@ -17,6 +17,66 @@ hardware_source: https://www.samsung.com/lb/business/smartphones/galaxy-s/galaxy
 hardware_checked: '2026-11-15'
 project:
   stage: research
+status:
+  boot: works
+  ssh: works
+  touchscreen: works
+  wifi: works
+  bluetooth: partial
+  gpu: partial
+  ui: partial
+status_evidence:
+  boot:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/49#issuecomment-7469360569
+  ssh:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/49#issuecomment-7469360569
+  touchscreen:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/12#issuecomment-7469356474
+  wifi:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/52#issuecomment-7469364370
+  bluetooth:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/61#issuecomment-7478562011
+  gpu:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/13#issuecomment-7469359383
+  ui:
+    date: '2026-12-07'
+    variant: SM-G998B (mb011); RAM/storage not recorded
+    url: https://github.com/omnipha/linux-samsung-s21-exynos2100/issues/51#issuecomment-7469363732
+release:
+  status: unreleased
+  maintenance: unowned
+notes: >
+  Debian 13 (trixie, arm64) attempt on one SM-G998B unit (hostname mb011),
+  documented in the linux-samsung-s21-exynos2100 acceptance matrix
+  (https://github.com/omnipha/linux-samsung-s21-exynos2100/blob/main/docs/p3s-acceptance-matrix.md,
+  read 2026-12-08) and built by
+  p3s-rescue/scripts/build-rootfs.sh
+  (https://github.com/omnipha/linux-samsung-s21-exynos2100/blob/main/p3s-rescue/scripts/build-rootfs.sh).
+  A custom mainline boot.img switches root into a 6 GiB ext4 Debian rootfs on
+  userdata (sda34); key-only SSH works over USB NCM. Results were measured
+  2026-12-06 to 2026-12-07 on kernel images v21 to v68 and are not one single
+  stable image: PASS for touch (s6sy792), WLAN (BCM4389 over PCIe,
+  WPA2 plus SSH, reconnect after warmboot) and Bluetooth (hci0 up, scan found
+  46 devices; pairing and audio profiles not tested). The GPU passes
+  headless Panfrost/Mali-G78 tests with a patched side-by-side Mesa
+  (glmark2 headless under phoc), but Phosh is still pinned to Pixman software
+  rendering. UI is upstream Debian phosh, phoc and squeekboard via greetd, not
+  Omnipha deck, keel or rudder. Audio is open (issue 60: v66 bootloop, v69
+  cancelled). No RAM/storage variant is recorded, and no Omnipha image is
+  published or flashable from these results. Nothing here is a Debian or
+  hardware claim beyond what the linked public issues state.
 upstream_os:
   ut:
     key: p3s
@@ -26,6 +86,6 @@ upstream_os:
   nura:
     status: not-checked
     image: none
-    note: Device status not checked; the Nura wiki page was inaccessible during inspection. No Omnipha boot or hardware tests recorded.
+    note: Device status not checked; the Nura wiki page was inaccessible during inspection.
     source: https://wiki.nura.eco/wiki/Samsung_Galaxy_S21_Ultra_(samsung-p3s)
     checked: '2026-11-15'
