@@ -8,7 +8,7 @@ README or a generic `fastboot` field in device.yaml. The camera stack is not
 verified; see [the open camera bring-up issue](https://github.com/omnipha/device-xiaomi-laurel/issues/1).
 
 - `device.yaml` — machine-readable status. Update it in the same PR as any change.
-- `APKBUILD`, `deviceinfo` — upstream packaging as reference.
+- `APKBUILD`, `deviceinfo` — historical Alpine/postmarketOS packaging as reference. Since 2026-12-08 the target userspace is Debian; these files are the old path and are not a finished Debian package. Preserve each measurement's actual userspace; a previous test is not a Debian result.
 - `deviceinfo.drm` — our variant adding `deviceinfo_drm="true"` so the panel is selectable as UI.
 - `APKBUILD.linux-nura-qcom-sm61x5` — kernel package pinned to omnipha/linux-sm61x5 (branch omnipha).
 - `firmware-sha256.txt` — checksums of firmware files extracted from the device. Firmware files themselves are never committed.

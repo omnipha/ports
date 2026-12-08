@@ -11,10 +11,14 @@ flashing/booting requires an explicit, scoped authorization and a verified
 rollback path; do not use the metadata below as a flashing recipe.
 
 - `device.yaml` — machine-readable status. Update it in the same PR as any change.
-- `APKBUILD`, `deviceinfo`, `modules-initfs` — device package modeled on
-  `xiaomi-laurel`, adapted to A/B (no dedicated recovery/boot-ramdisk
-  assumptions): header v4, `fastboot`, pagesize 4096, boot + vendor_boot
-  + dtbo partitions, vbmeta (experimental configuration only, not tested installation instructions).
+- `APKBUILD`, `deviceinfo`, `modules-initfs` — historical Alpine/postmarketOS
+  device package modeled on `xiaomi-laurel`, adapted to A/B (no dedicated
+  recovery/boot-ramdisk assumptions): header v4, `fastboot`, pagesize 4096,
+  boot + vendor_boot + dtbo partitions, vbmeta (experimental configuration
+  only, not tested installation instructions). Since 2026-12-08 the target
+  userspace is Debian. This APKBUILD path is the old one and is not a
+  finished Debian package. Measurements below that name postmarketOS or
+  Alpine stay labeled as those userspaces.
 - `APKBUILD.linux-omnipha-nothing-sm7635` — vendor kernel package pinned
   to the immutable NothingOSS commit per
   [omnipha/linux-sm7635](https://github.com/omnipha/linux-sm7635) source

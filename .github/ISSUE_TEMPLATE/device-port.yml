@@ -28,7 +28,7 @@ body:
     id: evidence
     attributes:
       label: Observed result and safe, reproducible evidence
-      description: Identify image/source commit, exact test, date, expected/observed result, redacted logs or public evidence URL. Use untested if no test was performed.
+      description: Identify image/source commit, exact test, date, expected/observed result, redacted logs or public evidence URL. Use untested if no test was performed. Since 2026-12-08 the target userspace is Debian; name the userspace that was actually measured. An Alpine or postmarketOS (APKBUILD) result is the old path and is not a Debian result. Do not present that packaging as finished.
     validations:
       required: true
   - type: textarea

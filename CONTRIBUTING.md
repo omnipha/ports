@@ -19,7 +19,10 @@ is not an Omnipha release.
    repo, follow its AGENTS.md policy), device packages/firmware *instructions*
    in `ports`, image definitions in `images`, and device test reports/issues in
    `device-<codename>`. No proprietary firmware, partition dumps or secrets.
-   Link cross-repo issues and PRs both ways.
+   Link cross-repo issues and PRs both ways. Since 2026-12-08 the target
+   userspace is Debian. Existing APKBUILD, Alpine and postmarketOS packaging
+   is the old path: do not present it as a finished Debian package, and do
+   not relabel a postmarketOS or Alpine measurement as a Debian result.
 
 ## Report a test, not a hunch
 

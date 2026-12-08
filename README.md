@@ -6,7 +6,7 @@ device database for Omnipha. This is where new device support lands.
 ## Layout
 - `devices/<codename>/` — one folder per device
   - `device.yaml` — status database entry (source of truth)
-  - `APKBUILD`, `deviceinfo`, … — packaging, based on upstream pmaports, with our fixes
+  - `APKBUILD`, `deviceinfo`, … — historical packaging based on upstream pmaports (Alpine/postmarketOS); not a finished Debian package
 - [`DEVICES.md`](DEVICES.md) — browsable status and contribution index, generated from `device.yaml`
 - [`GPU.md`](GPU.md) — devices ranked by GPU and max RAM for GPU workloads, generated from `hardware/*.yaml`
 - `devices.json` — machine-readable aggregate of all `device.yaml`, rebuilt by `tools/harvest.py index` (CI verifies it is fresh)
@@ -31,6 +31,14 @@ entries remain visible, including research-only models; only active ports need
 an individual device repo. `status` is historical/observed hardware, not a
 promise that an image is available. Old status entries without a public test
 link are legacy claims, not independently verified evidence.
+
+## Target userspace
+
+Since 2026-12-08, Debian is the target userspace. APKBUILD, Alpine and
+postmarketOS are the old packaging path; existing recipes remain as historical
+reference, not as finished Debian packages or installable images. Preserve
+each measurement's actual userspace: an Alpine/postmarketOS result is not a
+Debian result. This change alone does not change device status or release.
 
 ## Official images
 `upstream_os` records what upstream projects (Ubuntu Touch, Nura) report — it
