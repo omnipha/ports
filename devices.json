@@ -7982,7 +7982,7 @@
       "nura": {
         "status": "self-built",
         "image": "none",
-        "note": "self-built edge image verified: boot, USB-SSH, WLAN, DRM display, Adreno 610, Phosh without lockscreen; no release image",
+        "note": "self-built edge image verified: boot, USB-SSH, WLAN, DRM display, Adreno 610, upstream Phosh (not Omnipha deck/keel) without lockscreen; no release image",
         "source": "nura.eco/install",
         "url": "https://nura.eco/install/",
         "checked": "2026-10-18"

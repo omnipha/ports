@@ -192,6 +192,7 @@ def render_catalog():
         "Only `release.status: testing` or `official` with a public artifact, checksum, manifest and measured test/rollback evidence means an installable image.",
         "",
         "To contribute: open the device workspace if linked, otherwise propose a device port using [CONTRIBUTING.md](CONTRIBUTING.md). Read status and evidence before claiming that hardware works. Never flash from `image.yaml` alone.",
+        "UI sources: [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (compositor), [rudder](https://github.com/omnipha/rudder) (keyboard) are the Omnipha target forks of Phosh, Phoc and Stevia; reported `ui` results below describe the software actually installed, not these forks, unless a record says so.",
         "",
         "| Phone | Omnipha progress | Omnipha image | Reported hardware | Contribute |",
         "| --- | --- | --- | --- | --- |",

@@ -35,6 +35,6 @@ body:
     id: next
     attributes:
       label: Proposed next step and component owner
-      description: Kernel, ports package, images build, or device test. Link related Issues/PRs.
+      description: Kernel, ports package, images build, device test, or the UI sources deck (shell), keel (compositor) and rudder (keyboard). A Phosh/Phoc result describes what was installed; it is not a deck/keel result. Link related Issues/PRs.
     validations:
       required: true

@@ -50,6 +50,17 @@ never implies an Omnipha release. Omnipha's own image status is the separate
   and `maintenance: maintained`. Schema and tests enforce the *shape* of the
   evidence; maintainers must review its actual contents and accessibility.
 
+## Omnipha UI stack (target, not yet shipped)
+Omnipha's own mobile UI sources are three forks, all at upstream v0.59.0 with no code changes yet and still under their upstream binary/package names:
+
+| Role | Omnipha repo | Forked from | Upstream names still in use |
+| --- | --- | --- | --- |
+| Shell | [omnipha/deck](https://github.com/omnipha/deck) | Phosh | `phosh` |
+| Compositor (Wayland) | [omnipha/keel](https://github.com/omnipha/keel) | Phoc | `phoc` |
+| On-screen keyboard | [omnipha/rudder](https://github.com/omnipha/rudder) | Stevia | `phosh-osk-stevia` |
+
+This is the **target** UI source. No ports package, image definition or device test uses deck, keel or rudder yet. A `ui:` status or a "Phosh" note in a device record describes the upstream Phosh/Phoc that was actually installed on the test unit; do not relabel it as deck/keel/rudder. Report UI results against what ran, name the exact package and version, and send UI source changes to the matching repo above, not to `ports`. Origin and deviations: each repo's `DOWNSTREAM.md`.
+
 ## Device lifecycle
 `new` → `boot` → `ssh+network` → `usable-server` (profile: server) → `daily-phone`.
 

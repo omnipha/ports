@@ -19,6 +19,7 @@ Purpose: device packages + device.yaml database for all Omnipha-supported phones
 - `release.status: official` requires the gate in README.md ("Official images"): reproducible CI build, flashing/rollback docs, physical boot/network/SSH test (`release.evidence`), named `release-owner`, and `maintenance: maintained`. Enforced by `tools/harvest.py check` and tests (`python3 -m pytest tools/`).
 - `variants` lists sold ram/storage combinations. Do not store ram and storage as independent lists.
 - Never add prices. Used-price estimates go to omnipha/market.
+- UI stack: Omnipha's own sources are `omnipha/deck` (shell, Phosh fork), `omnipha/keel` (Wayland compositor, Phoc fork) and `omnipha/rudder` (on-screen keyboard, Stevia fork). They are the target, not yet packaged or tested on any device. `status.ui` and notes naming Phosh/Phoc describe upstream software actually installed; never rename them to deck/keel/rudder without a measured test of those packages (`status_evidence`). There is no schema field for the UI stack; do not invent one in `device.yaml`.
 - GPU model and external benchmarks live once in `hardware/`, never copied into a device file. A benchmark is not a Linux result.
 
 ## Commands

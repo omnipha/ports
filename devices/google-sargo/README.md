@@ -1,7 +1,9 @@
 # google-sargo (Google Pixel 3a)
 
 SDM670 device, second fully working Omnipha target: boots, SSH (key-only),
-WiFi (ath10k/WCN3990 via our regd patch), display, GPU, Phosh UI.
+WiFi (ath10k/WCN3990 via our regd patch), display, GPU, upstream Phosh UI.
+
+That Phosh result is the upstream shell as installed on the test image, not [deck](https://github.com/omnipha/deck), [keel](https://github.com/omnipha/keel) or [rudder](https://github.com/omnipha/rudder) (Omnipha's Phosh/Phoc/Stevia forks). Those are the target UI sources and have not been tested on this device.
 
 - `device.yaml` — machine-readable status. Update it in the same PR as any change.
 - `APKBUILD.linux-postmarketos-qcom-sdm670` — kernel package pinned to

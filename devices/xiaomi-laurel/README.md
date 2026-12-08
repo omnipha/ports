@@ -14,3 +14,5 @@ verified; see [the open camera bring-up issue](https://github.com/omnipha/device
 - `firmware-sha256.txt` — checksums of firmware files extracted from the device. Firmware files themselves are never committed.
 
 WiFi patch provenance: partly adapted from criollojoel10/pmos-laurel-sprout (6.1 kernel, license NOASSERTION — clarify before upstreaming).
+
+The `ui: partial` result is upstream Weston and Phosh as installed on the test image. It is not a result for [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (compositor) or [rudder](https://github.com/omnipha/rudder) (keyboard), which are the Omnipha UI sources and are not packaged or tested on this device yet.

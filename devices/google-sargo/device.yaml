@@ -15,7 +15,7 @@ status:
   wifi: works    # ath10k/WCN3990, regdom patch applied; 5 GHz DFS still crashes fw
   display: works
   gpu: works     # Adreno 615
-  ui: works      # Phosh, greetd autologin, no lockscreen
+  ui: works      # measured on upstream Phosh (greetd autologin, no lockscreen), not on Omnipha deck/keel/rudder
   touchscreen: untested
   audio: untested
   bluetooth: untested

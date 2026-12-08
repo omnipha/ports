@@ -47,6 +47,10 @@ rollback path; do not use the metadata below as a flashing recipe.
 - `firmware/` — extraction policy, checksums only. Firmware blobs are
   never committed.
 
+## UI
+
+No shell, compositor or on-screen keyboard has been tested on this device. Omnipha's own UI sources are [deck](https://github.com/omnipha/deck) (shell), [keel](https://github.com/omnipha/keel) (Wayland compositor) and [rudder](https://github.com/omnipha/rudder) (keyboard), forks of Phosh, Phoc and Stevia. They are not in this package and a future Phosh/Phoc test would not count as a deck/keel result. `status.display` stays `untested`.
+
 ## Staged guest closure versus server image (#18, 2026-10-27)
 
 This is a **host-only packaging comparison**, not an Omnipha boot or image.

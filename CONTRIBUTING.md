@@ -41,6 +41,18 @@ repo; then merge the corresponding `ports` status PR once its evidence is
 public. Never leave a status PR implying a completed hardware test from CI
 alone.
 
+## UI shell, compositor and keyboard
+
+Omnipha's own UI sources are [deck](https://github.com/omnipha/deck) (shell,
+Phosh fork), [keel](https://github.com/omnipha/keel) (Wayland compositor, Phoc
+fork) and [rudder](https://github.com/omnipha/rudder) (on-screen keyboard,
+Stevia fork). Fix UI code there. They are the target: today they are unmodified
+v0.59.0 imports with upstream names, and no device has been tested with them.
+When you report a UI result, state the package and version that actually ran
+(for example upstream Phosh/Phoc from postmarketOS). Keep that wording; do not
+relabel a Phosh/Phoc test as deck/keel, and do not record `ui: works` for deck,
+keel or rudder without a public test of those builds.
+
 ## Installation and release gate
 
 `project.stage` answers how far the port work has progressed. `status` answers
