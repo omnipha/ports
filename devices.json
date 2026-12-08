@@ -3300,9 +3300,9 @@
       "nura": {
         "status": "unverified",
         "image": "none",
-        "note": "EU models: no official unlock app; hard unlock; port candidate with unlock risk",
-        "source": "XDA/realme-kernel-opensource/GSMArena research 2026-10-19",
-        "checked": "2026-10-19"
+        "note": "Bootloader unlock not possible: no Oppo Deep Testing app exists for the Find X5 Pro (Gregor 2026-12-08; XDA thread 2022 agrees). Oppo offers Deep Testing only for Chinese models. Avoid as port candidate.",
+        "source": "https://xdaforums.com/t/question-bootloader-unlockable-custom-roms-root.4419989/",
+        "checked": "2026-12-08"
       }
     }
   },
