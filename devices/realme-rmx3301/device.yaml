@@ -1,9 +1,39 @@
 codename: realme-rmx3301
+aliases: [gt2pro, ferrari, RMX3300]
 name: Realme GT 2 Pro
 vendor: Realme
 year: 2022
 soc: sm8450
 soc_name: Snapdragon 8 Gen 1
+arch: aarch64
+kernel:
+  repo: omnipha/linux-qualcomm-sm8450
+  branch: main
+status:
+  boot: works       # Debian trixie arm64 PID 1 via usb0 RAM loop + switch_root, kernel 7.3.0, measured 2026-12-08 (linux-qualcomm-sm8450#10)
+  ssh: works        # openssh-server in rootfs; gadget console /dev/ttyACM0 verified
+  usb_gadget: works # 1d6b:0104 rndis + cdc_acm, stable; host-side 172.16.42.2/24
+  fastboot_return: works # reboot helper measured 6.26 s command-to-fastboot (linux-qualcomm-sm8450#11)
+  display: partial  # gt2fb custom console on ABL splash 0xb8000000 (1080x2412); no DRM/KMS yet (linux-qualcomm-sm8450#13)
+  wifi: untested    # kernel lacks PCI/CFG80211/ATH11K; WCN6855 over PCIe planned (linux-qualcomm-sm8450#12)
+  bluetooth: untested
+  touchscreen: untested
+  audio: untested
+  cameras: untested
+  modem: untested
+  sensors: untested
+  gps: untested
+  nfc: untested
+profiles: [agent-host]
+flash: fastboot
+device_repo: https://github.com/omnipha/device-realme-rmx3301
+maintainers:
+- id: sprintberlin
+  role: hardware-tester
+release:
+  status: unreleased
+  maintenance: unowned
+
 variants:
 - ram_gb: 8
   storage_gb: 128
@@ -13,6 +43,10 @@ variants:
   storage_gb: 256
 - ram_gb: 12
   storage_gb: 512
+
+project:
+  stage: bring-up
+
 upstream_os:
   ut:
     key: rmx3301
