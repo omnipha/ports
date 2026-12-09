@@ -16,8 +16,10 @@ notes: >
   but their ROM and OTA files differ. The XDA guide by g96818 says the phone must
   be unfolded, then `fastboot flashing unlock` works; the author personally validated
   only NA and says EU/IN can use the same unlock path but must not cross-flash ROM
-  files. Official LineageOS 24.0 (`xueying`, maintainer bgcngm) documents the same
-  command and requires stock Android 16 first. One XDA report says an already
+  files. Official LineageOS 24 weeklies (`xueying`, maintainer bgcngm) document the same
+  command, require stock Android 16 first, and use blobs from CPH2551_16.0.5.1301(EX01)
+  (XDA 4786054, edited 2026-10-19). Oppo Find N3 (CPH2499/PHN110) is a different device
+  and is not listed as supported. One XDA report says an already
   unlocked EU CPH2551 remained unlocked after updating from OxygenOS 15 to 16.
   Sources checked 2026-12-09:
   https://xdaforums.com/t/oneplus-open-cph2551-na-eu-in-root-guide-na-801-eu-in-821-android-15-update-no-longer-updating.4638771/
