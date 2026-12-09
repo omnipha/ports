@@ -297,6 +297,40 @@
     }
   },
   {
+    "id": "cubot-kingkong-11",
+    "codename": "cubot-kingkong-11",
+    "name": "Cubot KingKong 11",
+    "vendor": "Cubot",
+    "soc_name": "Dimensity 7025",
+    "nfc": true,
+    "stock_android": "Android 15",
+    "variants": [
+      {
+        "ram_gb": 8,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "kingkong-11",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-09"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "No LineageOS, postmarketOS or Ubuntu Touch port found; absence of search hits is not proof. Physical RAM 8 or 16 GB, plus the same amount of extended RAM from flash (manufacturer spec). Bootloader unlock not verified for this exact model; Bootloader Wall of Shame says Cubot uses the standard MediaTek procedure and publishes no kernel source. Port candidate for an own MediaTek port.",
+        "source": "https://cubot.net/phones/rugged-phone/KingKong11-specs?l=en-us",
+        "checked": "2026-12-09"
+      }
+    }
+  },
+  {
     "id": "cubot-kingkong-ax",
     "codename": "cubot-kingkong-ax",
     "name": "Cubot KingKong AX",
