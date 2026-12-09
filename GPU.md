@@ -9,7 +9,7 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 
 **Max RAM** is the largest sold variant. For language models RAM usually limits model size before the GPU does. A device is not suitable just because it appears here: check the Linux GPU column and [DEVICES.md](DEVICES.md).
 
-73 of 263 devices have a known GPU. 190 are not mapped yet.
+74 of 264 devices have a known GPU. 190 are not mapped yet.
 
 | Phone | SoC | GPU | 3DMark Wild Life Extreme | Geekbench 6 OpenCL | Max RAM | Linux GPU |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 | [OnePlus 11 5G](https://github.com/omnipha/ports/tree/main/devices/oneplus-salami) | Snapdragon 8 Gen 2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
 | [OnePlus 12R](https://github.com/omnipha/ports/tree/main/devices/oneplus-aston) | Snapdragon 8 Gen 2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
 | [OnePlus Ace 3](https://github.com/omnipha/ports/tree/main/devices/oneplus-astonc) | Snapdragon 8 Gen2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
+| [OnePlus Open](https://github.com/omnipha/ports/tree/main/devices/oneplus-xueying) | Snapdragon 8 Gen 2 (SM8550-AB) (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
 | [Poco F6 Pro / Redmi K70](https://github.com/omnipha/ports/tree/main/devices/xiaomi-vermeer) | Snapdragon 8 Gen 2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
 | [Redmi K60 Pro](https://github.com/omnipha/ports/tree/main/devices/xiaomi-socrates) | Snapdragon 8 Gen 2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 16 GB | untested |
 | [Motorola Edge 40 Pro](https://github.com/omnipha/ports/tree/main/devices/motorola-rtwo) | Snapdragon 8 Gen 2 (`sm8550`) | Adreno 740 | 3641 | 8858 | 12 GB | untested |
