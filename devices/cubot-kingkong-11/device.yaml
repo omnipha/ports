@@ -23,5 +23,8 @@ upstream_os:
       Bootloader unlock not verified for this exact model; Bootloader Wall of Shame says Cubot uses
       the standard MediaTek procedure and publishes no kernel source. Port candidate for an own
       MediaTek port.
+      Manufacturer firmware prefix is F041 (CUBOT_F041_KINGKONG_11_V14_20260909), not a proven Android
+      codename; source https://cubot.net/Support/id/138/cid/27?l=en-us. Chip code MT6855V is a third-party
+      claim, unverified on a unit.
     source: https://cubot.net/phones/rugged-phone/KingKong11-specs?l=en-us
     checked: '2026-12-09'
