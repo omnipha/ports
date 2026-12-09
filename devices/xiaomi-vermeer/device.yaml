@@ -26,3 +26,22 @@ upstream_os:
       12/512, 16/512, 16/1024. No 16/256.'
     source: https://wiki.lineageos.org/devices/
     checked: '2026-10-19'
+
+notes: >
+  Research-only unlock findings (checked 2026-12-09, not tested by Omnipha). No fastboot
+  unlock command: the global POCO F6 Pro (23113RKC6G) is officially unlockable only via the
+  Mi Unlock tool, a Mi account with phone number, a SIM, and binding under Mi Unlock status.
+  The tool may quote a wait of up to 30 days; one HyperOS device per account per year
+  (LineageOS install guide). Since September 2024 the required Xiaomi Community app request is
+  heavily quota-limited. XDA thread 4675388 documents successes on global units from
+  2024-09 to 2025-09 (EU, HyperOS 2, official tools only: post-90279920), and the guide
+  author declared the thread guide obsolete on 2026-08-28 (post-90715755).
+  Not established: current global quota, validity period of the approval, any HyperOS 3
+  unlock case on this device, and whether a China Redmi K70 can be unlocked.
+  The China variant is reported as blocked by Xiaomi.
+  Sources checked 2026-12-09:
+  https://wiki.lineageos.org/devices/vermeer/install/variant1
+  https://xdaforums.com/t/unlocking-bootloader-poco-f6-pro.4675388/post-90011283
+  https://xdaforums.com/t/unlocking-bootloader-poco-f6-pro.4675388/post-90715755
+  https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame/blob/main/brands/xiaomi/README.md
+
