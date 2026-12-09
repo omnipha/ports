@@ -24,3 +24,13 @@ upstream_os:
     note: official LineageOS 24.0; port candidate
     source: https://wiki.lineageos.org/devices/
     checked: '2026-10-19'
+
+notes: >
+  Bootloader unlock (researched 2026-12-09, not tested by Omnipha): global models
+  LE2123 (EU), LE2125 (NA), LE2121 (India) and LE2120 (China, ColorOS) unlock with the
+  standard procedure: enable OEM unlocking, then `fastboot oem unlock` in the bootloader,
+  which wipes the device (XDA guide 4252373). Exception: LE2127 (T-Mobile) needs an
+  unlock token that requires a T-Mobile proof of purchase (Bootloader Unlock Wall of Shame).
+  A unit reporting LE2123 can be a converted T-Mobile device and will ask for a token
+  (XDA 4574341), so check the rear sticker.
+
