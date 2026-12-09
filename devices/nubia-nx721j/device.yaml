@@ -1,0 +1,39 @@
+codename: nubia-nx721j
+name: nubia Z60 Ultra
+vendor: Nubia
+year: 2023
+soc: sm8650
+soc_name: Snapdragon 8 Gen 3 (SM8650-AB)
+nfc: true
+stock_android: Android 14, MyOS 14
+variants:
+- {ram_gb: 8, storage_gb: 256}
+- {ram_gb: 12, storage_gb: 256}
+- {ram_gb: 12, storage_gb: 512}
+- {ram_gb: 16, storage_gb: 512}
+- {ram_gb: 16, storage_gb: 1024}
+- {ram_gb: 24, storage_gb: 1024}
+notes: >
+  Research-only catalog record; NX721J is the model number, not a verified device codename.
+  Hardware and variants per https://www.gsmarena.com/zte_nubia_z60_ultra-12751.php
+  (checked 2026-12-09). Community reports unlock via engineering ABL flashed over EDL,
+  then fastboot; one success was reported on China ROM v0.19. Not tested by Omnipha;
+  firmware and regional compatibility are not fully established. Reports describe
+  bricks after the tool's Restore to PROD operation; an exact firmware-matching stock
+  ABL and backup are needed. Do not use this method on the Z60S Pro.
+  Sources: https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-89465642
+  and https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-89775702
+  (checked 2026-12-09).
+upstream_os:
+  ut:
+    key: nx721j
+    listed: false
+    note: Model number used as provisional lookup key; no matching device found in the Ubuntu Touch index.
+    source: https://devices.ubuntu-touch.io/
+    checked: '2026-12-09'
+  nura:
+    status: not-checked
+    image: none
+    note: Not checked; the wiki returned an Anubis bot challenge. No image claim.
+    source: https://wiki.nura.eco/
+    checked: '2026-12-09'

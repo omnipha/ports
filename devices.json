@@ -1959,6 +1959,110 @@
     }
   },
   {
+    "id": "nubia-nx721j",
+    "codename": "nubia-nx721j",
+    "name": "nubia Z60 Ultra",
+    "vendor": "Nubia",
+    "year": 2023,
+    "soc": "sm8650",
+    "soc_name": "Snapdragon 8 Gen 3 (SM8650-AB)",
+    "nfc": true,
+    "stock_android": "Android 14, MyOS 14",
+    "variants": [
+      {
+        "ram_gb": 8,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 1024
+      },
+      {
+        "ram_gb": 24,
+        "storage_gb": 1024
+      }
+    ],
+    "notes": "Research-only catalog record; NX721J is the model number, not a verified device codename. Hardware and variants per https://www.gsmarena.com/zte_nubia_z60_ultra-12751.php (checked 2026-12-09). Community reports unlock via engineering ABL flashed over EDL, then fastboot; one success was reported on China ROM v0.19. Not tested by Omnipha; firmware and regional compatibility are not fully established. Reports describe bricks after the tool's Restore to PROD operation; an exact firmware-matching stock ABL and backup are needed. Do not use this method on the Z60S Pro. Sources: https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-89465642 and https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-89775702 (checked 2026-12-09).\n",
+    "upstream_os": {
+      "ut": {
+        "key": "nx721j",
+        "listed": false,
+        "note": "Model number used as provisional lookup key; no matching device found in the Ubuntu Touch index.",
+        "source": "https://devices.ubuntu-touch.io/",
+        "checked": "2026-12-09"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Not checked; the wiki returned an Anubis bot challenge. No image claim.",
+        "source": "https://wiki.nura.eco/",
+        "checked": "2026-12-09"
+      }
+    }
+  },
+  {
+    "id": "nubia-nx725j",
+    "codename": "nubia-nx725j",
+    "name": "nubia Z60S Pro",
+    "vendor": "Nubia",
+    "year": 2024,
+    "soc": "sm8550",
+    "soc_name": "Snapdragon 8 Gen 2 (SM8550-AB)",
+    "nfc": null,
+    "stock_android": "Android 14, MyOS 14 (international), MyOS 14.5 (China)",
+    "variants": [
+      {
+        "ram_gb": 8,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 1024
+      },
+      {
+        "ram_gb": 24,
+        "storage_gb": 1024
+      }
+    ],
+    "notes": "Research-only catalog record; NX725J is the model number, not a verified device codename. Hardware and variants per https://www.gsmarena.com/zte_nubia_z60s_pro-13226.php (checked 2026-12-09); NFC is market-dependent. No confirmed bootloader unlock was found in the reviewed XDA threads. The author of the Z60 Ultra engineering ABL method explicitly says it does not work on Z60S Pro and warns of brick risk: https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-90022071 and https://xdaforums.com/t/tool-unlock-bootloader-root.4667756/post-89775762 (checked 2026-12-09). Do not apply the Ultra method to this device.\n",
+    "upstream_os": {
+      "ut": {
+        "key": "nx725j",
+        "listed": false,
+        "note": "Model number used as provisional lookup key; no matching device found in the Ubuntu Touch index.",
+        "source": "https://devices.ubuntu-touch.io/",
+        "checked": "2026-12-09"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Not checked; the wiki returned an Anubis bot challenge. No image claim.",
+        "source": "https://wiki.nura.eco/",
+        "checked": "2026-12-09"
+      }
+    }
+  },
+  {
     "id": "oneplus-aston",
     "codename": "oneplus-aston",
     "name": "OnePlus 12R",
@@ -5794,11 +5898,52 @@
   {
     "id": "realme-rmx3301",
     "codename": "realme-rmx3301",
+    "aliases": [
+      "gt2pro",
+      "ferrari",
+      "RMX3300"
+    ],
     "name": "Realme GT 2 Pro",
     "vendor": "Realme",
     "year": 2022,
     "soc": "sm8450",
     "soc_name": "Snapdragon 8 Gen 1",
+    "arch": "aarch64",
+    "kernel": {
+      "repo": "omnipha/linux-qualcomm-sm8450",
+      "branch": "main"
+    },
+    "status": {
+      "boot": "works",
+      "ssh": "works",
+      "usb_gadget": "works",
+      "fastboot_return": "works",
+      "display": "partial",
+      "wifi": "untested",
+      "bluetooth": "untested",
+      "touchscreen": "untested",
+      "audio": "untested",
+      "cameras": "untested",
+      "modem": "untested",
+      "sensors": "untested",
+      "gps": "untested",
+      "nfc": "untested"
+    },
+    "profiles": [
+      "agent-host"
+    ],
+    "flash": "fastboot",
+    "device_repo": "https://github.com/omnipha/device-realme-rmx3301",
+    "maintainers": [
+      {
+        "id": "sprintberlin",
+        "role": "hardware-tester"
+      }
+    ],
+    "release": {
+      "status": "unreleased",
+      "maintenance": "unowned"
+    },
     "variants": [
       {
         "ram_gb": 8,
@@ -5817,6 +5962,9 @@
         "storage_gb": 512
       }
     ],
+    "project": {
+      "stage": "bring-up"
+    },
     "upstream_os": {
       "ut": {
         "key": "rmx3301",
