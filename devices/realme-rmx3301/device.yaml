@@ -10,8 +10,8 @@ kernel:
   repo: omnipha/linux-qualcomm-sm8450
   branch: main
 status:
-  boot: works       # Debian trixie arm64 PID 1 via usb0 RAM loop + switch_root, kernel 7.3.0, measured 2026-12-08 (linux-qualcomm-sm8450#10)
-  ssh: works        # openssh-server in rootfs; gadget console /dev/ttyACM0 verified
+  boot: works       # Debian trixie arm64 PID 1 via USB RAM loop + switch_root, kernel 7.3.0, measured 2026-12-08 (linux-qualcomm-sm8450#10)
+  ssh: untested     # openssh-server installed; no verified SSH login found. Access verified through the serial gadget console.
   usb_gadget: works # 1d6b:0104 rndis + cdc_acm, stable; host-side 172.16.42.2/24
   fastboot_return: works # reboot helper measured 6.26 s command-to-fastboot (linux-qualcomm-sm8450#11)
   display: partial  # gt2fb custom console on ABL splash 0xb8000000 (1080x2412); no DRM/KMS yet (linux-qualcomm-sm8450#13)
@@ -24,6 +24,23 @@ status:
   sensors: untested
   gps: untested
   nfc: untested
+status_evidence:
+  boot:
+    date: '2026-12-08'
+    variant: RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware
+    url: https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7524716149
+  usb_gadget:
+    date: '2026-12-08'
+    variant: RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware
+    url: https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7523170846
+  fastboot_return:
+    date: '2026-12-08'
+    variant: RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware
+    url: https://github.com/omnipha/linux-qualcomm-sm8450/issues/11#issuecomment-7531245552
+  display:
+    date: '2026-12-08'
+    variant: RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware
+    url: https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7526952188
 profiles: [agent-host]
 flash: fastboot
 device_repo: https://github.com/omnipha/device-realme-rmx3301

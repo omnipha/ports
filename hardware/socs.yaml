@@ -3,6 +3,12 @@
 # mapped yet; they appear in GPU.md as "GPU unknown".
 # `note` records variants that share the GPU model but differ in clock.
 
+sm8650:
+  gpu: adreno-750
+  source: "https://nanoreview.net/en/soc/qualcomm-snapdragon-8-gen-3"
+  checked: "2026-12-09"
+  note: Snapdragon 8 Gen 3; page read directly, names Adreno 750 as the GPU
+
 sm8550:
   gpu: adreno-740
   source: "https://www.notebookcheck.net/Qualcomm-Adreno-740-GPU-Benchmarks-and-Specs.669947.0.html"

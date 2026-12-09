@@ -5915,7 +5915,7 @@
     },
     "status": {
       "boot": "works",
-      "ssh": "works",
+      "ssh": "untested",
       "usb_gadget": "works",
       "fastboot_return": "works",
       "display": "partial",
@@ -5928,6 +5928,28 @@
       "sensors": "untested",
       "gps": "untested",
       "nfc": "untested"
+    },
+    "status_evidence": {
+      "boot": {
+        "date": "2026-12-08",
+        "variant": "RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7524716149"
+      },
+      "usb_gadget": {
+        "date": "2026-12-08",
+        "variant": "RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7523170846"
+      },
+      "fastboot_return": {
+        "date": "2026-12-08",
+        "variant": "RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8450/issues/11#issuecomment-7531245552"
+      },
+      "display": {
+        "date": "2026-12-08",
+        "variant": "RMX3301 (mb009), RE547F, 12 GB RAM; RMX3300 firmware",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8450/issues/10#issuecomment-7526952188"
+      }
     },
     "profiles": [
       "agent-host"

@@ -17,6 +17,11 @@ adreno-730:
     3dmark_wild_life_extreme_unlimited: {avg: 2544, min: 1567, max: 2899, n: 45, source: "https://www.notebookcheck.net/Qualcomm-Adreno-730-GPU-Benchmarks-and-Specs.583409.0.html", checked: "2026-10-22"}
     geekbench6_opencl: {avg: 5752, min: 5301, max: 6421, n: 3, source: "https://www.notebookcheck.net/Qualcomm-Adreno-730-GPU-Benchmarks-and-Specs.583409.0.html", checked: "2026-10-22"}
 
+adreno-750:
+  vendor: Qualcomm
+  name: Adreno 750
+  benchmarks: {}
+
 adreno-660:
   vendor: Qualcomm
   name: Adreno 660
