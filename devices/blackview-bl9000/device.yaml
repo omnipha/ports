@@ -1,0 +1,22 @@
+codename: blackview-bl9000
+name: Blackview BL9000
+vendor: Blackview
+soc_name: Dimensity 8020
+variants:
+- ram_gb: 12
+  storage_gb: 512
+upstream_os:
+  ut:
+    key: bl9000
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. Schwächer belegt: nur GSMArena (UFS 3.1),
+      Hersteller-Seite nicht geprüft. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate
+      for an own port.'
+    source: https://www.gsmarena.com/blackview_bl9000-12795.php
+    checked: '2026-12-12'

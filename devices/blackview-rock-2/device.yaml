@@ -1,0 +1,22 @@
+codename: blackview-rock-2
+name: Blackview ROCK 2
+vendor: Blackview
+soc_name: Unisoc T8100
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: rock-2
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. Schwächer belegt: Blackview nennt 8 GB,
+      12 GB nur bei einem Händler (hemfrance.com). Kein GSMArena-Eintrag. UFS 2.2. Bootloader-Unlock für
+      dieses Modell nicht geprüft. Port candidate for an own port.'
+    source: https://support.blackview.hk/product/rock2
+    checked: '2026-12-12'

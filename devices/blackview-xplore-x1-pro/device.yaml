@@ -1,0 +1,22 @@
+codename: blackview-xplore-x1-pro
+name: Blackview XPLORE X1 Pro
+vendor: Blackview
+soc_name: Dimensity 7050
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: xplore-x1-pro
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, devicespecifications).
+      UFS 3.1. Marketing 48 GB = 12 + 36 Extended. Bootloader-Unlock für dieses Modell nicht geprüft.
+      Port candidate for an own port.'
+    source: https://www.gsmarena.com/blackview_xplore_x1_pro_5g-14858.php
+    checked: '2026-12-12'

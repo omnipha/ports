@@ -156,6 +156,34 @@
     }
   },
   {
+    "id": "blackview-bl9000",
+    "codename": "blackview-bl9000",
+    "name": "Blackview BL9000",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 8020",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "bl9000",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. Schwächer belegt: nur GSMArena (UFS 3.1), Hersteller-Seite nicht geprüft. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_bl9000-12795.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
     "id": "blackview-bl9000-pro",
     "codename": "blackview-bl9000-pro",
     "name": "Blackview BL9000 Pro",
@@ -184,6 +212,118 @@
     }
   },
   {
+    "id": "blackview-bv8200",
+    "codename": "blackview-bv8200",
+    "name": "Blackview BV8200",
+    "vendor": "Blackview",
+    "soc_name": "Helio G100",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "bv8200",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, PhoneArena-Snippet). Hersteller-Spec nicht gelesen. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_bv8200-13636.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-bv9300",
+    "codename": "blackview-bv9300",
+    "name": "Blackview BV9300",
+    "vendor": "Blackview",
+    "soc_name": "Helio G99",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "bv9300",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. Schwächer belegt: GSMArena und Kimovil, beide nur als Suchsnippet. Ein Händlerlisting nennt 16 GB, keiner Variante zuordenbar, nicht übernommen. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_bv9300-12266.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-bv9300-pro",
+    "codename": "blackview-bv9300-pro",
+    "name": "Blackview BV9300 Pro",
+    "vendor": "Blackview",
+    "soc_name": "Helio G99",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "bv9300-pro",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (devicespecifications, blackview.hk). 8-GB-Variante nur bei devicespecifications und einem Händler. Marketing 24 GB = 12 + 12 virtuell. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.devicespecifications.com/en/model/55965eb0",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-fort-200",
+    "codename": "blackview-fort-200",
+    "name": "Blackview FORT 200",
+    "vendor": "Blackview",
+    "soc_name": "Helio G100",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "fort-200",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, support.blackview.hk). Es gibt auch 6 GB. Widerspruch: blackview.hk-Snippet nennt 6 GB + 128 GB, Support-Center und GSMArena 256 GB; 128-GB-Variante nicht bestätigt. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_fort_200-14767.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
     "id": "blackview-fort-5",
     "codename": "blackview-fort-5",
     "name": "Blackview FORT 5",
@@ -208,6 +348,62 @@
         "note": "No LineageOS, postmarketOS or Ubuntu Touch support found. Physical 12 GB LPDDR4X, plus 24 GB extension. Sold in the German Blackview store. Bootloader unlock not verified for this exact model. Port candidate for an own MediaTek port.",
         "source": "https://de.blackview.hk/products/fort-5-price",
         "checked": "2026-10-22"
+      }
+    }
+  },
+  {
+    "id": "blackview-rock-2",
+    "codename": "blackview-rock-2",
+    "name": "Blackview ROCK 2",
+    "vendor": "Blackview",
+    "soc_name": "Unisoc T8100",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "rock-2",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. Schwächer belegt: Blackview nennt 8 GB, 12 GB nur bei einem Händler (hemfrance.com). Kein GSMArena-Eintrag. UFS 2.2. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://support.blackview.hk/product/rock2",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-rock-5",
+    "codename": "blackview-rock-5",
+    "name": "Blackview ROCK 5",
+    "vendor": "Blackview",
+    "soc_name": "Helio G100",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "rock-5",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, blackview.hk). Es gibt auch 6 GB / 256 GB (UFS 2.2). Marketing 48 GB = 12 + 36 Extended. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_rock_5-14786.php",
+        "checked": "2026-12-12"
       }
     }
   },
@@ -244,6 +440,70 @@
     }
   },
   {
+    "id": "blackview-xplore-1-pro",
+    "codename": "blackview-xplore-1-pro",
+    "name": "Blackview XPLORE 1 Pro",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 7050",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-1-pro",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. Schwächer belegt: GSMArena kennt nur 16 GB / 512 GB (UFS 3.1). 12/256 steht nur bei blackview.hk (Suchsnippet) und devicespecifications. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_xplore_1_pro_5g-14836.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-xplore-1-walkie-talkie",
+    "codename": "blackview-xplore-1-walkie-talkie",
+    "name": "Blackview XPLORE 1 Walkie Talkie",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 7050",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-1-walkie-talkie",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. 2 Quellen, teils nur Snippets (blackview.hk, devicespecifications, manuals.plus: up to 48 GB = 12/16 physical + virtual). Keine GSMArena-Seite. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.devicespecifications.com/en/model/33b96598",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
     "id": "blackview-xplore-2",
     "codename": "blackview-xplore-2",
     "name": "Blackview XPLORE 2",
@@ -272,6 +532,126 @@
         "note": "No LineageOS, postmarketOS or Ubuntu Touch support found. 12 and 16 GB LPDDR5X, UFS 4.0. Sold in the German Blackview store. Bootloader unlock not verified for this exact model. Port candidate for an own MediaTek port.",
         "source": "https://de.blackview.hk/products/xplore-2-price",
         "checked": "2026-10-22"
+      }
+    }
+  },
+  {
+    "id": "blackview-xplore-2-projector",
+    "codename": "blackview-xplore-2-projector",
+    "name": "Blackview XPLORE 2 Projector",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 8300",
+    "variants": [
+      {
+        "ram_gb": 16,
+        "storage_gb": 1024
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-2-projector",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 16 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, store.blackview.hk als Snippet). Eine Variante, UFS 4.0. Marketing 48 GB = 16 + 32 Extended. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_xplore_2_projector_5g-14837.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-xplore-2-satellite",
+    "codename": "blackview-xplore-2-satellite",
+    "name": "Blackview XPLORE 2 Satellite",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 8300",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": null
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": null
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-2-satellite",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, store.blackview.hk). UFS 4.0. Marketing 48 GB = 16 + 32 Extended. Zuordnung RAM zu Speicher nicht geprüft. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_xplore_2_satellite_5g-14838.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-xplore-x1",
+    "codename": "blackview-xplore-x1",
+    "name": "Blackview XPLORE X1",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 7050",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-x1",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, support.blackview.hk). GSMArena nennt für beide RAM-Stufen 256 GB, Blackview 12/256 und 16/512; Abweichung bei GSMArena vermutet, ungeklärt. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_xplore_x1_5g-14439.php",
+        "checked": "2026-12-12"
+      }
+    }
+  },
+  {
+    "id": "blackview-xplore-x1-pro",
+    "codename": "blackview-xplore-x1-pro",
+    "name": "Blackview XPLORE X1 Pro",
+    "vendor": "Blackview",
+    "soc_name": "Dimensity 7050",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "xplore-x1-pro",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-12"
+      },
+      "nura": {
+        "status": "not-checked",
+        "image": "none",
+        "note": "Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, devicespecifications). UFS 3.1. Marketing 48 GB = 12 + 36 Extended. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.",
+        "source": "https://www.gsmarena.com/blackview_xplore_x1_pro_5g-14858.php",
+        "checked": "2026-12-12"
       }
     }
   },

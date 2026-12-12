@@ -1,0 +1,24 @@
+codename: blackview-xplore-1-walkie-talkie
+name: Blackview XPLORE 1 Walkie Talkie
+vendor: Blackview
+soc_name: Dimensity 7050
+variants:
+- ram_gb: 12
+  storage_gb: 256
+- ram_gb: 16
+  storage_gb: 512
+upstream_os:
+  ut:
+    key: xplore-1-walkie-talkie
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. 2 Quellen, teils nur Snippets (blackview.hk,
+      devicespecifications, manuals.plus: up to 48 GB = 12/16 physical + virtual). Keine GSMArena-Seite.
+      Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.'
+    source: https://www.devicespecifications.com/en/model/33b96598
+    checked: '2026-12-12'

@@ -1,0 +1,22 @@
+codename: blackview-bv8200
+name: Blackview BV8200
+vendor: Blackview
+soc_name: Helio G100
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: bv8200
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, PhoneArena-Snippet).
+      Hersteller-Spec nicht gelesen. Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate
+      for an own port.'
+    source: https://www.gsmarena.com/blackview_bv8200-13636.php
+    checked: '2026-12-12'

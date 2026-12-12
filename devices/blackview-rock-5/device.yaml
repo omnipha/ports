@@ -1,0 +1,22 @@
+codename: blackview-rock-5
+name: Blackview ROCK 5
+vendor: Blackview
+soc_name: Helio G100
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: rock-5
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, blackview.hk). Es
+      gibt auch 6 GB / 256 GB (UFS 2.2). Marketing 48 GB = 12 + 36 Extended. Bootloader-Unlock für dieses
+      Modell nicht geprüft. Port candidate for an own port.'
+    source: https://www.gsmarena.com/blackview_rock_5-14786.php
+    checked: '2026-12-12'

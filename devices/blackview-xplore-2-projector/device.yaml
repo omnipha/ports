@@ -1,0 +1,22 @@
+codename: blackview-xplore-2-projector
+name: Blackview XPLORE 2 Projector
+vendor: Blackview
+soc_name: Dimensity 8300
+variants:
+- ram_gb: 16
+  storage_gb: 1024
+upstream_os:
+  ut:
+    key: xplore-2-projector
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 16 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, store.blackview.hk
+      als Snippet). Eine Variante, UFS 4.0. Marketing 48 GB = 16 + 32 Extended. Bootloader-Unlock für
+      dieses Modell nicht geprüft. Port candidate for an own port.'
+    source: https://www.gsmarena.com/blackview_xplore_2_projector_5g-14837.php
+    checked: '2026-12-12'

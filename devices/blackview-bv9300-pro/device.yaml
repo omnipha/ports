@@ -1,0 +1,22 @@
+codename: blackview-bv9300-pro
+name: Blackview BV9300 Pro
+vendor: Blackview
+soc_name: Helio G99
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: bv9300-pro
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (devicespecifications, blackview.hk).
+      8-GB-Variante nur bei devicespecifications und einem Händler. Marketing 24 GB = 12 + 12 virtuell.
+      Bootloader-Unlock für dieses Modell nicht geprüft. Port candidate for an own port.'
+    source: https://www.devicespecifications.com/en/model/55965eb0
+    checked: '2026-12-12'

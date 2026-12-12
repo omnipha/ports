@@ -1,0 +1,23 @@
+codename: blackview-fort-200
+name: Blackview FORT 200
+vendor: Blackview
+soc_name: Helio G100
+variants:
+- ram_gb: 12
+  storage_gb: 256
+upstream_os:
+  ut:
+    key: fort-200
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, support.blackview.hk).
+      Es gibt auch 6 GB. Widerspruch: blackview.hk-Snippet nennt 6 GB + 128 GB, Support-Center und GSMArena
+      256 GB; 128-GB-Variante nicht bestätigt. Bootloader-Unlock für dieses Modell nicht geprüft. Port
+      candidate for an own port.'
+    source: https://www.gsmarena.com/blackview_fort_200-14767.php
+    checked: '2026-12-12'

@@ -1,0 +1,24 @@
+codename: blackview-xplore-2-satellite
+name: Blackview XPLORE 2 Satellite
+vendor: Blackview
+soc_name: Dimensity 8300
+variants:
+- ram_gb: 12
+  storage_gb: null
+- ram_gb: 16
+  storage_gb: null
+upstream_os:
+  ut:
+    key: xplore-2-satellite
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-12'
+  nura:
+    status: not-checked
+    image: none
+    note: 'Nicht gegen Ubuntu Touch, pmaports oder LineageOS geprüft, kein Port bekannt. Physischer RAM
+      laut Datenblatt/Shops: 12/16 GB, Extended RAM nicht gezählt. 2 Quellen (GSMArena, store.blackview.hk).
+      UFS 4.0. Marketing 48 GB = 16 + 32 Extended. Zuordnung RAM zu Speicher nicht geprüft. Bootloader-Unlock
+      für dieses Modell nicht geprüft. Port candidate for an own port.'
+    source: https://www.gsmarena.com/blackview_xplore_2_satellite_5g-14838.php
+    checked: '2026-12-12'
