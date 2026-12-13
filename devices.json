@@ -8325,6 +8325,53 @@
     }
   },
   {
+    "id": "xiaomi-degas",
+    "codename": "xiaomi-degas",
+    "aliases": [
+      "degas",
+      "2406APNFAG"
+    ],
+    "name": "Xiaomi 14T (Global)",
+    "vendor": "Xiaomi",
+    "year": 2024,
+    "soc": "mt6897",
+    "soc_name": "Dimensity 8300 Ultra",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 1024
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "degas",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-13"
+      },
+      "nura": {
+        "status": "unverified",
+        "image": "none",
+        "note": "Global model 2406APNFAG, codename degas. The China sibling is Redmi K70 Ultra (rothko), a different device. Not in the pmaports mirror (GitHub API, device directory, 2026-12-13) and not on devices.ubuntu-touch.io. No official LineageOS entry (wiki search empty). Unofficial Android trees only: degas-developers LineageOS 23 device tree (pushed 2026-09-16), nyxianglyph crDroid 16 tree (pushed 2026-12-01), Advnirr TWRP tree (pushed 2026-11-24). Xiaomi published kernel sources: MiCode/Xiaomi_Kernel_OpenSource branch bsp-degas-u-oss, kernel 6.1.57 (11f638af, 2024-10-30), plus MTK_kernel_modules branch bsp-degas-u-oss. Bootloader: official Mi Unlock works for Global per one XDA report (itsCapPrice, 2025-03-03, thread 4654009 page 102, read in a logged-in browser), community quota and a 72 h wait (thread 4746083, 2025-06-24). The HyperOS bypass list covers mainland China only and does not list degas; rothko is Blocked there. Nothing measured on our hardware.",
+        "source": "https://xdaforums.com/t/how-to-unlock-bootloader-on-xiaomi-hyperos-1-2-3-4-all-devices-except-cn.4654009/page-102",
+        "url": "https://www.gsmarena.com/xiaomi_14t-13329.php",
+        "checked": "2026-12-13"
+      }
+    }
+  },
+  {
     "id": "xiaomi-diting",
     "codename": "xiaomi-diting",
     "name": "Xiaomi 12T Pro / Redmi K50 Ultra",
