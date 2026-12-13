@@ -25,3 +25,10 @@ upstream_os:
     source: pmaports-mirror
     url: https://gitlab.postmarketos.org/postmarketOS/pmaports/-/tree/master/device/testing
     checked: '2026-10-18'
+status:
+  stability: blocked  # kernel 7.2.0-rc2-gc47ac9d5b6a9-dirty hangs under load (soft lockup of all CPUs, 2026-12-12/13); lacks #44 reserved-memory and stability fix
+status_evidence:
+  stability:
+    date: '2026-12-13'
+    variant: SM-G973F
+    url: https://github.com/omnipha/linux-samsung-s10-exynos9820/issues/377
