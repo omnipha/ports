@@ -34,12 +34,13 @@ upstream_os:
       reported by cristian.iosub). No report combines HyperOS 3.0.307.0 with a successful unlock, so that
       build is unconfirmed. The HyperOS bypass list covers mainland China only; rothko is Blocked there.
       Measured from a photo (2026-12-14, no ADB): HyperOS 3.0.307.0 WNNEUXM.C07 EEA, Android 16, patch
-      2026-10-01, storage display 341.7/528 GB with 16 GB incl. memory extension (512 GB flash + 16 GB
-      extension). Physical RAM split of this unit not derivable from the photo. Nothing else measured
-      on hardware. RAM: 12 GB physical per manufacturer (mi.com specs and FAQ KA-491502/KA-491239: 12
-      GB LPDDR5X with 256/512/1024 GB UFS 4.0). The 16 GB tier is GSMArena-only, contradicts mi.com, and
-      is not adopted. UltraSpace (512GB+16GB etc.) is extra usable storage from the over-provision area,
-      on by default, not RAM; separate from Memory extension (virtual RAM).'
+      2026-10-01, storage display 341.7/528 GB with the note 16 GB storage extension, i.e. the 512 GB
+      variant plus 16 GB UltraSpace (UFS storage extension, on by default, no off switch per mi.com FAQ
+      KA-543970). Nothing else measured on hardware. RAM: 12 GB physical in every variant per manufacturer
+      (mi.com specs and FAQ KA-491502/KA-491239: 12 GB LPDDR5X with 256/512/1024 GB UFS 4.0), so this
+      unit has 12 GB. The 16 GB tier is GSMArena-only, contradicts mi.com, and is not adopted. UltraSpace
+      is extra usable storage, not RAM. Memory extension (virtual RAM, mi.com FAQ KA-503404) is a separate
+      optional feature and not counted.'
     source: https://xdaforums.com/t/xiaomi-14t-pro-unlocked-bootloader-complete-hyperos-2-0-android-15.4722228/
     url: https://www.gsmarena.com/xiaomi_14t_pro-13328.php
     checked: '2026-12-14'
