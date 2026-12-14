@@ -62,3 +62,9 @@ exynos9825:
   source: "https://www.notebookcheck.net/Samsung-Exynos-9825-SoC-Benchmarks-and-Specs.432496.0.html"
   checked: "2026-10-22"
   note: Exynos 9825 in the Galaxy Note 10 and Note 10+. Mali-G76 MP12, a bit faster than the 9820 version per the source
+
+mt6991:
+  gpu: immortalis-g925-mc12
+  source: "https://www.mi.com/global/product/xiaomi-15t-pro/specs/"
+  checked: "2026-12-14"
+  note: Dimensity 9400+; GPU model per Xiaomi, SoC identifier per https://www.deviceinfo.app/devices/xiaomi/15t-pro

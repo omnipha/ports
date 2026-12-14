@@ -56,3 +56,8 @@ mali-g76-mp12:
   name: Mali-G76 MP12
   benchmarks:
     3dmark_sling_shot_extreme_es31_unlimited_graphics: {avg: 5606, min: 5358, max: 6087, n: 6, source: "https://www.notebookcheck.net/ARM-Mali-G76-MP12-GPU-Benchmarks-and-Specs.410627.0.html", checked: "2026-10-22"}
+
+immortalis-g925-mc12:
+  vendor: ARM
+  name: Immortalis-G925 MC12
+  benchmarks: {}

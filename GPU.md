@@ -9,7 +9,7 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 
 **Max RAM** is the largest sold variant. For language models RAM usually limits model size before the GPU does. A device is not suitable just because it appears here: check the Linux GPU column and [DEVICES.md](DEVICES.md).
 
-74 of 282 devices have a known GPU. 208 are not mapped yet.
+75 of 283 devices have a known GPU. 208 are not mapped yet.
 
 | Phone | SoC | GPU | 3DMark Wild Life Extreme | Geekbench 6 OpenCL | Max RAM | Linux GPU |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -82,6 +82,7 @@ Use this to pick hardware for GPU workloads such as local language models. Two d
 | [Galaxy Note 10+ (Exynos)](https://github.com/omnipha/ports/tree/main/devices/samsung-d1x) | Exynos 9825 (`exynos9825`) | Mali-G76 MP12 | n/a | n/a | 12 GB | untested |
 | [Galaxy S10+ (Exynos)](https://github.com/omnipha/ports/tree/main/devices/samsung-beyond2lte) | Exynos 9820 (`exynos9820`) | Mali-G76 MP12 | n/a | n/a | 12 GB | untested |
 | [Sony Xperia 1 VI](https://github.com/omnipha/ports/tree/main/devices/sony-pdx245) | Snapdragon 8 Gen3 (`sm8650`) | Adreno 750 | n/a | n/a | 12 GB | untested |
+| [Xiaomi 15T Pro (Global)](https://github.com/omnipha/ports/tree/main/devices/xiaomi-klimt) | Dimensity 9400+ (`mt6991`) | Immortalis-G925 MC12 | n/a | n/a | 12 GB | untested |
 | [Galaxy Note 10 (Exynos)](https://github.com/omnipha/ports/tree/main/devices/samsung-d1) | Exynos 9825 (`exynos9825`) | Mali-G76 MP12 | n/a | n/a | 8 GB | untested |
 | [Galaxy S10 (Exynos)](https://github.com/omnipha/ports/tree/main/devices/samsung-beyond1lte) | Exynos 9820 (`exynos9820`) | Mali-G76 MP12 | n/a | n/a | 8 GB | untested |
 | [Galaxy S10 5G (Exynos)](https://github.com/omnipha/ports/tree/main/devices/samsung-beyondx) | Exynos 9820 (`exynos9820`) | Mali-G76 MP12 | n/a | n/a | 8 GB | untested |

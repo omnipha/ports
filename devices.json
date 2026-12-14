@@ -8711,6 +8711,49 @@
     }
   },
   {
+    "id": "xiaomi-klimt",
+    "codename": "xiaomi-klimt",
+    "aliases": [
+      "klimt",
+      "2506BPN68G"
+    ],
+    "name": "Xiaomi 15T Pro (Global)",
+    "vendor": "Xiaomi",
+    "year": 2025,
+    "soc": "mt6991",
+    "soc_name": "Dimensity 9400+",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 512
+      },
+      {
+        "ram_gb": 12,
+        "storage_gb": 1024
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "klimt",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-14"
+      },
+      "nura": {
+        "status": "unverified",
+        "image": "none",
+        "note": "Global model 2506BPN68G, codename klimt. Not in the pmaports mirror (complete Git tree, 2026-12-14) and not on devices.ubuntu-touch.io (111 devices). No official LineageOS entry; the wiki match klimtwifi is the Samsung Galaxy Tab S 8.4 Wi-Fi. Unofficial Android trees only: misakazip-dev device and kernel trees used by experimental WitAqua 4.0 (XDA 4800959, 2026-09-08, boot not independently verified) and iowaz Evolution X/LineageOS recipe reporting builds booted through 2026-12-05 (android_custom_rom_building_klimt, third-party report). Xiaomi published kernel sources: MiCode/Xiaomi_Kernel_OpenSource and MTK_kernel_modules branch bsp-klimt-v-oss, kernel 6.6.56 (9ba5e8d5f3, 2025-10-22), Android V / t-alps-release-v0.mp1.rc-V12.13. Bootloader: Global official Mi Unlock is reported by JoshuaOrNot (XDA thread 4767370 post 90430703, 2026-01-01). Community-app quota failed, section 3 of the HyperOS unlock thread got a token, Windows fastboot driver was required, then Mi Unlock imposed a 3-day wait and erased data; Magisk followed. The exact HyperOS build is not stated. NOSS8 calls the model Global-only and warns that a replaced motherboard in a recent used return may not unlock (post 90611026, 2026-05-28). A later post names the AQLR script as the hard part of getting authorization (post 90612397, 2026-05-30) without a paired firmware version. No report combines the exact HyperOS build with a successful unlock. The HyperOS bypass list covers mainland China only and does not list klimt. RAM: 12 GB LPDDR5X in every variant with 256/512/1024 GB UFS 4.1 per mi.com. Nothing measured on our hardware.",
+        "source": "https://xdaforums.com/t/can-xiaomi-15t-pro-bootloader-be-unlocked-device-rooted.4767370/",
+        "url": "https://www.mi.com/global/product/xiaomi-15t-pro/specs/",
+        "checked": "2026-12-14"
+      }
+    }
+  },
+  {
     "id": "xiaomi-laurel",
     "codename": "xiaomi-laurel",
     "aliases": [
