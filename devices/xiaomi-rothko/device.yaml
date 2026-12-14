@@ -1,0 +1,45 @@
+codename: xiaomi-rothko
+aliases: [rothko, 2407FPN8EG]
+name: Xiaomi 14T Pro (Global)
+vendor: Xiaomi
+year: 2024
+soc: mt6989
+soc_name: Dimensity 9300+
+variants:
+- ram_gb: 12
+  storage_gb: 256
+- ram_gb: 12
+  storage_gb: 512
+- ram_gb: 16
+  storage_gb: 512
+- ram_gb: 12
+  storage_gb: 1024
+
+upstream_os:
+  ut:
+    key: rothko
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-14'
+  nura:
+    status: unverified
+    image: none
+    note: >-
+      Global model 2407FPN8EG, codename rothko (MT6989). The China sibling Redmi K70 Ultra shares
+      the codename but is a different device. Not in the pmaports mirror (GitHub API, 2026-12-13)
+      and not on devices.ubuntu-touch.io. No official LineageOS entry. Unofficial Android trees
+      only: nyxianglyph crDroid 17 (pushed 2026-11-28), Xiaomi-Rothko-development (WIP, 2025-09-25),
+      OXEALOT (pushed 2026-12-05); TWRP trees from JonesqPacMan (WIP, 2025-10-02), Sanya87532 and
+      KSN2redawew (2026-12-05). Xiaomi published kernel sources: MiCode/Xiaomi_Kernel_OpenSource
+      branch bsp-rothko-u-oss, kernel 6.1.57 (197c453d, 2024-10-10). Bootloader: official Mi Unlock
+      works for Global per XDA thread 4722228 (fromiOS2Android, 2025-03-03, HyperOS 2.0 with UBL and
+      Magisk, unlock via paid third party for 75 USD; quota pain reported by cristian.iosub). No
+      report combines HyperOS 3.0.307.0 with a successful unlock, so that build is unconfirmed. The
+      HyperOS bypass list covers mainland China only; rothko is Blocked there. Measured from a
+      photo (2026-12-14, no ADB): HyperOS 3.0.307.0 WNNEUXM.C07 EEA, Android 16, patch 2026-10-01,
+      storage display 341.7/528 GB with 16 GB incl. memory extension (512 GB flash + 16 GB
+      extension). Physical RAM split of this unit not derivable from the photo. Nothing else
+      measured on hardware.
+    source: https://xdaforums.com/t/xiaomi-14t-pro-unlocked-bootloader-complete-hyperos-2-0-android-15.4722228/
+    url: https://www.gsmarena.com/xiaomi_14t_pro-13328.php
+    checked: '2026-12-14'
