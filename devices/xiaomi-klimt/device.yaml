@@ -33,10 +33,12 @@ upstream_os:
       Bootloader: Global official Mi Unlock is reported by JoshuaOrNot (XDA thread 4767370 post 90430703,
       2026-01-01). Community-app quota failed, section 3 of the HyperOS unlock thread got a token, Windows
       fastboot driver was required, then Mi Unlock imposed a 3-day wait and erased data; Magisk followed.
-      The exact HyperOS build is not stated. NOSS8 calls the model Global-only and warns that a replaced
+      In post 90407987 (2025-12-13) the same user names HyperOS 2.0.203.0.VOSTRXM on a Global 2506BPN68G;
+      no firmware change is reported before the success, and no post names version and success together.
+      HyperOS 3 is unconfirmed. NOSS8 calls the model Global-only and warns that a replaced
       motherboard in a recent used return may not unlock (post 90611026, 2026-05-28). A later post names
-      the AQLR script as the hard part of getting authorization (post 90612397, 2026-05-30) without a paired
-      firmware version. No report combines the exact HyperOS build with a successful unlock. The HyperOS bypass list covers mainland China only and does not list klimt. RAM: 12 GB LPDDR5X
+      the AQLR script as the hard part of getting authorization (soadfan, post 90612397, 2026-05-30) without
+      a paired firmware version. Paid instant unlocks are advertised on YouTube only; no verified paid service is reported. The HyperOS bypass list covers mainland China only and does not list klimt. RAM: 12 GB LPDDR5X
       in every variant with 256/512/1024 GB UFS 4.1 per mi.com. Nothing measured on our hardware.'
     source: https://xdaforums.com/t/can-xiaomi-15t-pro-bootloader-be-unlocked-device-rooted.4767370/
     url: https://www.mi.com/global/product/xiaomi-15t-pro/specs/
