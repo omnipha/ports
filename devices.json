@@ -9107,6 +9107,45 @@
     }
   },
   {
+    "id": "xiaomi-miro",
+    "codename": "xiaomi-miro",
+    "aliases": [
+      "miro",
+      "24122RKC7G"
+    ],
+    "name": "POCO F7 Ultra (Global) / Redmi K80 Pro",
+    "vendor": "Xiaomi",
+    "year": 2025,
+    "soc": "sm8750",
+    "soc_name": "Snapdragon 8 Elite",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "miro",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-15"
+      },
+      "nura": {
+        "status": "unverified",
+        "image": "none",
+        "note": "Global POCO F7 Ultra model 24122RKC7G and China Redmi K80 Pro share codename miro, but their firmware and unlock rules do not. Official RAM/storage pairs are 12/256 and 16/512, both LPDDR5X and UFS 4.1, per mi.com; GSMArena lists the same pairs. Not on devices.ubuntu-touch.io (111 devices parsed 2026-12-15) and no device-xiaomi-miro package in the omnipha pmaports mirror (complete main tree). No official LineageOS wiki entry was found. Xiaomi published kernel sources: MiCode/Xiaomi_Kernel_OpenSource branch bsp-miro-v-oss, listed as REDMI K80 PRO Android V, kernel 6.6.30, commit cbcc4fd (2025-01-23), CAF tag qcom-LA.VENDOR.14.3.0.r1-14500-r1.0.r1_00042.0. Bootloader, Global only: NOSS8 says the POCO can use the HyperOS unlock flow while the China Xiaomi/Redmi cannot (XDA 4728032 posts 90027156 and 90190346). redmugen reports binding a POCO F7 Ultra on HyperOS 2.0.203.0.VOMMIXM to an account with the quota script and then waiting 72 hours (XDA 4654009 post 90316810, 2025-10-07); that post does not report the later Mi Unlock result. MassZERO says the bootloader was already unlocked (XDA 4731111 post 90060455, 2025-04-20) without a firmware version. ChaoticPlasm could not get past the Community quota in January 2026 (XDA 4775085). Cryptotooth reports obtaining unlock permission on 2026-06-22 (post 90636128), not completion of the 72-hour Mi Unlock. skyNET later says he unlocked before installing an unofficial ROM (XDA 4792277 post 90644773, 2026-06-30), again without firmware or evidence. JYap was still blocked by the Community app on HyperOS 2 in November 2025 (post 90354988). HyperOS 3 has no paired success report. The June 2026 unofficial SELinux one-click guide (XDA 4792954) is not a verified success: its SoC label SM8850 conflicts with SM8750, its author is not the tool developer, and later posts on 2026-09-02 and 2026-11-07 say the bootloader stayed locked. Cross-flashing China and Global firmware is reported to hit anti-crossflash protection (NOSS8, post 90028690). Paid remote-unlock claims are not device-verified. Experimental SunUEFI-miro v0.1.0 (2026-11-30, prerelease) targets native Debian on miro, but its README says the full install still needs an end-to-end test; hardware validation is focused on the Redmi K80 Pro. Nothing was measured on our hardware.",
+        "source": "https://xdaforums.com/t/unlock-redmi-k80-pro-poco-f7-ultra.4728032/",
+        "url": "https://www.mi.com/global/product/poco-f7-ultra/specs/",
+        "checked": "2026-12-15"
+      }
+    }
+  },
+  {
     "id": "xiaomi-mondrian",
     "codename": "xiaomi-mondrian",
     "name": "Poco F5 Pro / Redmi K60",

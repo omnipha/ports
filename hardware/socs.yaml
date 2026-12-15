@@ -3,6 +3,12 @@
 # mapped yet; they appear in GPU.md as "GPU unknown".
 # `note` records variants that share the GPU model but differ in clock.
 
+sm8750:
+  gpu: adreno-830
+  source: "https://www.gsmarena.com/xiaomi_poco_f7_ultra-13723.php"
+  checked: "2026-12-15"
+  note: Snapdragon 8 Elite (SM8750-AB); GSMArena names Adreno 830 as the GPU
+
 sm8650:
   gpu: adreno-750
   source: "https://nanoreview.net/en/soc/qualcomm-snapdragon-8-gen-3"
