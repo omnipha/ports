@@ -20,7 +20,34 @@ upstream_os:
   nura:
     status: unverified
     image: none
-    note: 'unlock conditional: Deep Testing works on A11/12 era firmware, A13 needs rollback; allowlist
-      per model (verified 2026-10-19, zenfyrdev wall-of-shame + XDA)'
-    source: XDA/realme-kernel-opensource/GSMArena research 2026-10-19
-    checked: '2026-10-19'
+    note: >-
+      Bootloader unlock is difficult but possible for exactly this RMX3370, not proven for RMX3371,
+      other Realme models or Oppo. XDA-Developers reported on 2022-01-25 that Realme enabled Deep
+      Testing on the GT Neo 2 for Chinese, then European and Indian variants: request approval,
+      start Deep Testing to enter fastboot, then run fastboot flashing unlock, which wipes data.
+      The XDA guide 4391679 started with an Indian RUI 2.0 / Android 11 device, later added
+      DeepTestApkNew for RUI 3 / Android 12 and qualified this as applying to supported regions.
+      The model/region allowlist was not stable: guide reports include Malaysia rejected with
+      'this phone model does not support deep testing' or 'Failed to submit', several RU failures,
+      an EU application processing for 10 days and a later approval in under five minutes after
+      global servers reportedly reopened. Requests for an RUI 4 / Android 13 APK stayed unanswered.
+      The Wall of Shame describes Deep Testing as conditional on supported models and regions;
+      China and India are confirmed and other regions are only reports. It maps v1.0.0 to RUI 2 and
+      older, v1.0.1/1.1.0 to RUI 3 and newer, notes that the 2023 server exploit is obsolete and
+      calls a Full-OTA region switch unverified. Those are general Realme rules, not an RUI 4
+      success record for this phone. In XDA thread 4769778, post 90386838 (2025-11-27) has RUI 4.0
+      EX01 (Global or RU unclear), Deep Testing failing and asks about rollback to RUI 3.0/2.0.
+      The same user claims an unlock with an unlinked QCOM tool / 4pda guide (post 90409332) but
+      then reports no SIM and reboots about every five minutes. Post 90469555 reports the same
+      symptoms. Post 90469810 describes a black-screen fastboot hang after an unofficial telegra.ph
+      method and an edit saying only 'fixed', without the fix. Post 90781955 (2026-10-18) reports
+      Deep Testing failure, no manufacturer support and no stock ROM backup available. Therefore
+      the official historical path is confirmed, recent RUI 4.0 EX01 is unresolved, rollback is
+      unverified and the third-party QCOM/EDL route has modem, boot-loop and recovery risks.
+      No success was measured on our hardware.
+    source: >-
+      https://www.xda-developers.com/realme-gt-neo-2-bootloader-unlock/
+      https://xdaforums.com/t/bootloader-unlock-realme-gt-neo-2-rmx3370-all-variants.4391679/
+      https://xdaforums.com/t/how-to-unlock-bootloader-on-realme-gt-neo-2-in-2025.4769778/
+      https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame/blob/main/brands/oppo/README.md
+    checked: '2026-12-15'
