@@ -21,7 +21,41 @@ upstream_os:
   nura:
     status: unverified
     image: none
-    note: 'EU models: no official unlock app; EDL/firehose workaround only; port candidate with unlock
-      risk'
-    source: XDA/realme-kernel-opensource/GSMArena research 2026-10-19
-    checked: '2026-10-19'
+    note: >-
+      Bootloader unlock is high risk for this exact model. The previous
+      October 2026 note claiming EU devices had only an EDL/firehose
+      workaround was too absolute: the XDA threads read for this update do
+      not document a complete, device-verified EDL/firehose unlock for
+      CPH2173. In XDA 4648512, post 89249517 reports that plain fastboot oem
+      unlock fails with 'Command not supported in default implementation'.
+      Post 89265591 (2024-01-09) reports one completed Find X3 Pro unlock by
+      downgrading to ColorOS 11, installing the OPPO In-depth Testing app,
+      submitting an unlock application and waiting about one month, but does
+      not identify the region, model number, build, app version or final
+      unlock command. It therefore does not prove an EU CPH2173 unlock. In
+      XDA 4266133, posts 84974007 and the quoted 86601075 distinguish
+      Global from Chinese models and describe a ColorOS 11-only unlock app;
+      post 88251663 explicitly excludes Find X3 Neo, but that whole thread
+      concerns the non-Pro Find X3. In the PixelOS thread 4742340, posts
+      90149552 and 90150274 say the application route existed on ColorOS 11
+      while OPPO blocked the Deep Testing channel on ColorOS 14. On page 2,
+      post 90449947 confirms the 2026 downgrade trial used Chinese PEEM00;
+      post 90449953 says European CPH2173 gets no downgrade package. Post
+      90812686 (2026-11-10) reports a retail CPH2173EEA on
+      CPH2173_14.0.0.2102(EX01) with ro.boot.flash.locked=1, green verified
+      boot and unusable OEM unlocking. A separate XDA 4791608 downgrade
+      attempt on a Vodafone EU CPH2173 produced persistent boot loops
+      despite reachable EDL. General Oppo reverse engineering in XDA 4490041
+      describes a server-approved, RSA/X.509-protected fastboot unlock
+      entitlement, but no working bypass for this phone. Chinese Coolapk
+      claims, modified DeepTesting APKs and paid remote unlock services are
+      unverified here. No success was measured on our hardware and no Linux
+      port is documented. Check exact variant, firmware, current unlock state
+      and a tested stock restore path before considering this device.
+    source: >-
+      https://xdaforums.com/t/how-to-unlock-bootloader-oppo-find-x3-pro.4648512/
+      https://xdaforums.com/t/is-it-possible-to-unlock-the-bootloader-of-the-oppo-find-x3.4266133/
+      https://xdaforums.com/t/rom-15-0-0_r32-pixelos-for-oppo-find-x3-pro-peem00-cph2173-fussi-unofficial.4742340/
+      https://xdaforums.com/t/i-soft-bricked-my-oppo-find-x3-pro-while-trying-to-downgrade.4791608/
+      https://xdaforums.com/t/discussion-a-thread-to-collate-and-share-what-is-known-about-unlocking-fastboot-on-oppo-devices.4490041/
+    checked: '2026-12-16'
