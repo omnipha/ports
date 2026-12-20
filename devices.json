@@ -3848,8 +3848,28 @@
     ],
     "hardware_source": "https://www.oppo.com/es/smartphones/series-find-x/find-x3-neo/",
     "hardware_checked": "2026-11-15",
+    "kernel": {
+      "repo": "omnipha/linux-qualcomm-sm8250",
+      "branch": "mb014-bringup"
+    },
+    "status": {
+      "boot": "works",
+      "ssh": "works",
+      "usb_gadget": "works",
+      "fastboot_return": "partial",
+      "display": "partial",
+      "wifi": "untested",
+      "bluetooth": "untested",
+      "touchscreen": "untested",
+      "audio": "untested",
+      "cameras": "untested",
+      "modem": "untested",
+      "sensors": "untested",
+      "gps": "untested",
+      "nfc": "untested"
+    },
     "project": {
-      "stage": "research"
+      "stage": "bring-up"
     },
     "upstream_os": {
       "ut": {
@@ -3865,6 +3885,40 @@
         "note": "Nura support has not been checked. No Omnipha boot or hardware tests are recorded.",
         "source": "not checked",
         "checked": "2026-11-15"
+      }
+    },
+    "device_repo": "https://github.com/omnipha/device-oppo-cph2207",
+    "maintainers": [
+      {
+        "id": "sprintberlin",
+        "role": "hardware-tester"
+      }
+    ],
+    "status_evidence": {
+      "boot": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM, unlocked bootloader",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+      },
+      "display": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912"
+      },
+      "ssh": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+      },
+      "usb_gadget": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+      },
+      "fastboot_return": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912"
       }
     }
   },
