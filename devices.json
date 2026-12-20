@@ -3759,9 +3759,9 @@
       "nura": {
         "status": "unverified",
         "image": "none",
-        "note": "port candidate added 2026-10-19: no mainline device tree yet, see note",
+        "note": "Unlock evidence 2026-12-20 (XDA, read only): EU CPH2009 has no confirmed bootloader unlock; Deep Testing reports (2020) exist only for the Chinese PCRM00 twin, fingerprint broke after unlock, no TWRP or custom ROM ever published, dm-verity failures after a generic fastboot oem unlock attempt. No mainline device tree; no Linux port.",
         "source": "pmaports-mirror",
-        "checked": "2026-10-19"
+        "checked": "2026-12-20"
       }
     }
   },
