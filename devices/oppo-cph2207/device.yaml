@@ -41,10 +41,6 @@ upstream_os:
     note: Nura support has not been checked. No Omnipha boot or hardware tests are recorded.
     source: not checked
     checked: '2026-11-15'
-device_repo: https://github.com/omnipha/device-oppo-cph2207
-maintainers:
-- id: sprintberlin
-  role: hardware-tester
 status_evidence:
   boot:
     date: '2026-12-20'
