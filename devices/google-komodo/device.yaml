@@ -1,0 +1,20 @@
+codename: google-komodo
+name: Pixel 9 Pro XL
+vendor: Google
+year: 2024
+soc_name: Google Tensor G4
+variants:
+- ram_gb: 16
+  storage_gb: null
+upstream_os:
+  ut:
+    key: komodo
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-21'
+  nura:
+    status: unverified
+    image: none
+    note: 'Official LineageOS 24.0 (Android 17, kernel 6.1, maintainer mikeioannina); install requires Android 17 stock first. Bootloader unlocked via fastboot flashing unlock (Google, no code system). GPU Mali-G715 MC7; GSMArena lab: 3DMark Wild Life Extreme 2540, AnTuTu v10 1380138, Geekbench 6 4854. Ubuntu Touch not listed (devices.ubuntu-touch.io, 2026-12-21); postmarketOS not verified (wiki blocked).'
+    source: https://wiki.lineageos.org/devices/komodo/
+    checked: '2026-12-21'
