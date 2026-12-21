@@ -15,7 +15,7 @@ status:
   boot: works        # Linux 7.3.9 fastboot boot into Debian 13 (trixie) systemd PID 1 on /dev/sda11 (mb014-bringup, measured 2026-12-20)
   ssh: works         # key-only SSH over 18d1:d001 NCM gadget (172.16.42.1); Debian openssh-server and initramfs dropbear rescue
   usb_gadget: works  # persistent usb0 NCM 18d1:d001 on 172.16.42.1/24 with dnsmasq DHCP, metric 1000 rescue route; soft_connect reconnect verified
-  fastboot_return: partial # 600s initramfs timer armed; test-fail/panic/hang suite run, analysis pending
+  fastboot_return: partial # fastboot boot suite verified (860bb380d/03e7c126e): reboot-mode 7s, test-fail 13s, test-panic 19s, test-hang 49s, warm panic 18s (pstore); 600s /init timer packed (not waited); flashed boot untested
   display: works     # native panel-amb655x on msm_dpu DSI-1 1080x2400@90Hz, backlight; two 10-min stability runs with 0 new errors
   wifi: works        # QCA6390 ath11k_pci wlp1s0 auto-connected, metric 400 default route, ping/DNS OK, reboot-persistent
   bluetooth: untested
@@ -69,4 +69,4 @@ status_evidence:
   fastboot_return:
     date: '2026-12-20'
     variant: CPH2207EEA 12 GB RAM
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/18#issuecomment-7887903686
