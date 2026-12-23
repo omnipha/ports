@@ -3886,10 +3886,12 @@
       "ssh": "works",
       "usb_gadget": "works",
       "fastboot_return": "partial",
-      "display": "partial",
-      "wifi": "untested",
+      "console": "partial",
+      "pstore": "partial",
+      "display": "works",
+      "wifi": "works",
       "bluetooth": "untested",
-      "touchscreen": "untested",
+      "touchscreen": "works",
       "audio": "untested",
       "cameras": "untested",
       "modem": "untested",
@@ -3920,27 +3922,47 @@
       "boot": {
         "date": "2026-12-20",
         "variant": "CPH2207EEA 12 GB RAM, unlocked bootloader",
-        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7889031574"
+      },
+      "console": {
+        "date": "2026-12-23",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/19#issuecomment-7975393785"
+      },
+      "pstore": {
+        "date": "2026-12-23",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/19#issuecomment-7975393785"
       },
       "display": {
-        "date": "2026-12-20",
+        "date": "2026-12-23",
         "variant": "CPH2207EEA 12 GB RAM",
-        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912"
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/20#issuecomment-7975394649"
       },
       "ssh": {
         "date": "2026-12-20",
         "variant": "CPH2207EEA 12 GB RAM",
-        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7889031574"
       },
       "usb_gadget": {
         "date": "2026-12-20",
         "variant": "CPH2207EEA 12 GB RAM",
-        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091"
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7892803653"
+      },
+      "wifi": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7892803653"
+      },
+      "touchscreen": {
+        "date": "2026-12-20",
+        "variant": "CPH2207EEA 12 GB RAM",
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/24#issuecomment-7892056367"
       },
       "fastboot_return": {
         "date": "2026-12-20",
         "variant": "CPH2207EEA 12 GB RAM",
-        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912"
+        "url": "https://github.com/omnipha/linux-qualcomm-sm8250/issues/18#issuecomment-7887903686"
       }
     }
   },

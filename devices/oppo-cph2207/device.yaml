@@ -12,14 +12,16 @@ kernel:
   repo: omnipha/linux-qualcomm-sm8250
   branch: mb014-bringup
 status:
-  boot: works        # Linux 7.3.9 fastboot boot into busybox init, SSH over NCM gadget (mb014-bringup, measured 2026-12-20)
-  ssh: works         # dropbear key-only on 172.16.42.1 via 18d1:d001 NCM
-  usb_gadget: works  # NCM gadget in test initramfs; persistent userspace setup pending
-  fastboot_return: partial # 600s initramfs timer armed; test-fail/panic/hang suite run, analysis pending
-  display: partial   # simple-framebuffer /dev/fb0 1080x2400 + tty0 console content verified; no DRM panel driver
-  wifi: untested
+  boot: works        # Linux 7.3.9 fastboot boot into Debian 13 (trixie) systemd PID 1 on /dev/sda11 (mb014-bringup, measured 2026-12-20)
+  ssh: works         # key-only SSH over 18d1:d001 NCM gadget (172.16.42.1); Debian openssh-server and initramfs dropbear rescue
+  usb_gadget: works  # persistent usb0 NCM 18d1:d001 on 172.16.42.1/24 with dnsmasq DHCP, metric 1000 rescue route; soft_connect reconnect verified
+  fastboot_return: partial # fastboot boot suite verified (860bb380d/03e7c126e): reboot-mode 7s, test-fail 13s, test-panic 19s, test-hang 49s, warm panic 18s (pstore); 600s /init timer packed (not waited); flashed boot untested
+  console: partial   # console=tty0 fbcon=nodefer, /proc/consoles lists tty0 and ramoops-1, fb0 -> ae01000.display-controller/graphics/fb0 (7.3.9-g626df16b475b, 2026-12-23); initramfs status screen on physical panel not measured
+  pstore: partial    # /sys/fs/pstore mounted rw, /sys/module/ramoops present, ramoops-1 in /proc/consoles, DTS ramoops@b0000000 no-map (7.3.9-g626df16b475b, 2026-12-23); CONFIG_PSTORE_FTRACE unset; warm-panic recovery only measured on 7.3.9-g03e7c126e8fe (2026-12-20)
+  display: works     # native panel-amb655x on msm_dpu card1-DSI-1 1080x2400, androidboot.panel_err=0, fb0 -> ae01000.display-controller (measured node card1 vs acceptance /dev/dri/card0; backlight and two 10-min 90Hz stability runs measured 2026-12-20)
+  wifi: works        # QCA6390 ath11k_pci wlp1s0 auto-connected, metric 400 default route, ping/DNS OK, reboot-persistent
   bluetooth: untested
-  touchscreen: untested
+  touchscreen: works # s6sy792; owner verdict confirmed working properly (2026-12-20)
   audio: untested
   cameras: untested
   modem: untested
@@ -45,20 +47,36 @@ status_evidence:
   boot:
     date: '2026-12-20'
     variant: CPH2207EEA 12 GB RAM, unlocked bootloader
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091
-  display:
-    date: '2026-12-20'
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7889031574
+  console:
+    date: '2026-12-23'
     variant: CPH2207EEA 12 GB RAM
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/19#issuecomment-7975393785
+  pstore:
+    date: '2026-12-23'
+    variant: CPH2207EEA 12 GB RAM
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/19#issuecomment-7975393785
+  display:
+    date: '2026-12-23'
+    variant: CPH2207EEA 12 GB RAM
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/20#issuecomment-7975394649
   ssh:
     date: '2026-12-20'
     variant: CPH2207EEA 12 GB RAM
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7889031574
   usb_gadget:
     date: '2026-12-20'
     variant: CPH2207EEA 12 GB RAM
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/10#issuecomment-7886755091
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7892803653
+  wifi:
+    date: '2026-12-20'
+    variant: CPH2207EEA 12 GB RAM
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/23#issuecomment-7892803653
+  touchscreen:
+    date: '2026-12-20'
+    variant: CPH2207EEA 12 GB RAM
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/24#issuecomment-7892056367
   fastboot_return:
     date: '2026-12-20'
     variant: CPH2207EEA 12 GB RAM
-    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/21#issuecomment-7886754912
+    url: https://github.com/omnipha/linux-qualcomm-sm8250/issues/18#issuecomment-7887903686
