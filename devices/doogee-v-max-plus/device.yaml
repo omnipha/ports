@@ -1,0 +1,24 @@
+codename: doogee-v-max-plus
+name: DOOGEE V Max Plus
+vendor: Doogee
+year: 2024
+soc_name: Dimensity 7050
+nfc: true
+stock_android: Android 14
+variants:
+- ram_gb: 16
+  storage_gb: 512
+upstream_os:
+  ut:
+    key: doogee-v-max-plus
+    listed: false
+    source: devices.ubuntu-touch.io
+    checked: '2026-12-27'
+  nura:
+    status: unverified
+    image: none
+    note: 'Rugged phone, 22000 mAh battery, IP68/IP69K, MIL-STD-810H. Physical 16 GB RAM plus 20 GB virtual
+      (advertised 36 GB), 512 GB storage. No LineageOS, postmarketOS or Ubuntu Touch support found for this
+      exact model. Same Dimensity 7050 platform as doogee-s200x. Bootloader unlock not verified.'
+    source: https://www.gsmarena.com/doogee_v_max_plus-13382.php
+    checked: '2026-12-27'
