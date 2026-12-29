@@ -1,5 +1,39 @@
 [
   {
+    "id": "asus-ai2205",
+    "codename": "asus-ai2205",
+    "name": "Asus ROG Phone 7",
+    "vendor": "Asus",
+    "year": 2023,
+    "soc": "sm8550",
+    "soc_name": "Snapdragon 8 Gen 2",
+    "variants": [
+      {
+        "ram_gb": 12,
+        "storage_gb": 256
+      },
+      {
+        "ram_gb": 16,
+        "storage_gb": 512
+      }
+    ],
+    "upstream_os": {
+      "ut": {
+        "key": "ai2205",
+        "listed": false,
+        "source": "devices.ubuntu-touch.io",
+        "checked": "2026-12-29"
+      },
+      "nura": {
+        "status": "unverified",
+        "image": "none",
+        "note": "Gaming flagship, 6000 mAh, IP54, Wi-Fi 6E/7 tri-band, 3.5 mm jack. Official ASUS Unlock Device App dead since May 2023 for all models: server-side rejection (\"Failed to unlock your device\", error 24802, dm.asus.com, XDA 4582229), ROG Phone 7 Ultimate owner hit the same wall in June 2023 (4579743). ASUS pulled the unlock app/tool and discontinued unlocking incl. 2023 devices (noted 2026-10-22). CN to WW converted units fail server validation over region fingerprint mismatch; no verified unlock path, no documented success for this model (own unlock-question thread 4784614 from Apr 2026 has no solution). EDL firehose threads exist only as brick recovery. No mainline device tree, no LineageOS, not in the Ubuntu Touch catalog. Only interesting with a bootloader already unlocked before purchase.",
+        "source": "https://www.gsmarena.com/asus_rog_phone_7-12223.php",
+        "checked": "2026-12-29"
+      }
+    }
+  },
+  {
     "id": "asus-obiwan",
     "codename": "asus-obiwan",
     "name": "ROG Phone 3",
