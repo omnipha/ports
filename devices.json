@@ -9835,9 +9835,9 @@
       "nura": {
         "status": "unverified",
         "image": "none",
-        "note": "No official LineageOS. Unofficial LineageOS 20 (XDA, 2023) and custom ROM collections exist. Nura wiki page exists but close-to-mainline kernel is not possible and no device package is in the repositories. Bootloader unlock via Xiaomi Mi account with waiting period (about 168 hours) is documented for this model.",
-        "source": "https://xdaforums.com/t/rom-13-unofficial-lineageos-20-for-mi-11-ultra.4618973",
-        "checked": "2026-10-24"
+        "note": "No official LineageOS. Unofficial LineageOS 20 (XDA, 2023) and custom ROM collections exist. Nura wiki page exists but close-to-mainline kernel is not possible and no device package is in the repositories. Unlock evidence 2026-12-30 (XDA, read only): Global M2102K1G unlockable via Mi Unlock (Mi account bound to the device, about 168 hours wait, miflash unlock) per NOSS8 in 4802916, Sep 2026, same path as the Mi 11 venus unit we unlocked 2026-12-13. China M2102K1C on HyperOS/global ROM: \"No longer possible\" per NOSS8; one user downgraded to MIUI 14 CN and unlocked (4802916, Dec 2026). CN tutorial 4777582 warns: flashing an Engineering ROM directly on the Mi 11 Ultra destroys the system, downgrade first. Motherboard replacement blocks the official Mi Unlock (4693322). Xiaomi ended updates at Android 14; newer only via AOSP ROMs.",
+        "source": "https://xdaforums.com/t/anyway-to-unlock-the-bootloader-on-a-cn-mi-11-ultra-on-global-hyperos-2-0-7-0.4802916",
+        "checked": "2026-12-30"
       }
     }
   },
